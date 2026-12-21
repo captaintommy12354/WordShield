@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/og-image.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO：面向「重度 AI 使用者」的长尾高意图词 -->
+    <title>WordShield — AI 프롬프트를 다시는 잃어버리지 마세요 | Windows 자동 저장</title>
+    <meta name="description" content="WordShield 는 Windows 의 ChatGPT, Claude, Copilot, 데스크톱 앱 등 어떤 프로그램에 입력한 프롬프트든 자동으로 저장합니다. 100% 로컬, 클라우드 없음, 구독 없음. 무료 플랜 제공, 평생 결제는 $99.9.">
+    <meta name="keywords" content="save AI prompts, prompt manager for Windows, auto-save ChatGPT prompts, Claude prompt backup, local prompt library, prompt deduplication, offline prompt manager, one-time license">
+    <meta name="author" content="WordShield">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="WordShield — AI 프롬프트를 다시는 잃어버리지 마세요 | Windows 자동 저장">
+    <meta property="og:description" content="WordShield 는 Windows 의 ChatGPT, Claude, Copilot, 데스크톱 앱 등 어떤 프로그램에 입력한 프롬프트든 자동으로 저장합니다. 100% 로컬, 클라우드 없음, 구독 없음. 무료 플랜 제공, 평생 결제는 $99.9.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wordshield.app.workbuddy.host/ko.html">
+    <meta property="og:image" content="https://wordshield.app.workbuddy.host/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="词盾 WordShield">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WordShield — AI 프롬프트를 다시는 잃어버리지 마세요 | Windows 자동 저장">
+    <meta name="twitter:description" content="WordShield 는 Windows 의 ChatGPT, Claude, Copilot, 데스크톱 앱 등 어떤 프로그램에 입력한 프롬프트든 자동으로 저장합니다. 100% 로컬, 클라우드 없음, 구독 없음. 무료 플랜 제공, 평생 결제는 $99.9.">
+    <meta name="twitter:image" content="https://wordshield.app.workbuddy.host/og-image.png">
+
+    <!-- Canonical -->
+    <link rel="alternate" hreflang="en" href="https://wordshield.app.workbuddy.host/">
+<link rel="alternate" hreflang="zh" href="https://wordshield.app.workbuddy.host/zh.html">
+<link rel="alternate" hreflang="es" href="https://wordshield.app.workbuddy.host/es.html">
+<link rel="alternate" hreflang="pt" href="https://wordshield.app.workbuddy.host/pt.html">
+<link rel="alternate" hreflang="de" href="https://wordshield.app.workbuddy.host/de.html">
+<link rel="alternate" hreflang="fr" href="https://wordshield.app.workbuddy.host/fr.html">
+<link rel="alternate" hreflang="ja" href="https://wordshield.app.workbuddy.host/ja.html">
+<link rel="alternate" hreflang="ko" href="https://wordshield.app.workbuddy.host/ko.html">
+<link rel="alternate" hreflang="x-default" href="https://wordshield.app.workbuddy.host/">
+    <link rel="canonical" href="https://wordshield.app.workbuddy.host/ko.html">
+
+    <!-- Schema.org：SoftwareApplication + FAQPage（抢问答富摘要） -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "WordShield",
+      "alternateName": "词盾",
+      "description": "WordShield 는 Windows 의 ChatGPT, Claude, Copilot, 데스크톱 앱 등 어떤 프로그램에 입력한 프롬프트든 자동으로 저장합니다. 100% 로컬, 클라우드 없음, 구독 없음. 무료 플랜 제공, 평생 결제는 $99.9.",
+      "url": "https://wordshield.app.workbuddy.host/ko.html",
+      "image": "https://wordshield.app.workbuddy.host/og-image.png",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "AI Prompt Management",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "1.14.0",
+      "fileSize": "50.0MB",
+      "inLanguage": [
+        "en",
+        "zh",
+        "es",
+        "pt",
+        "de",
+        "fr",
+        "ja",
+        "ko"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "View your latest 100 prompts; older ones kept, never deleted"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "69.90",
+          "priceCurrency": "USD",
+          "description": "1 year, includes AI analysis and full-app capture"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime",
+          "price": "99.90",
+          "priceCurrency": "USD",
+          "description": "One-time payment, yours forever"
+        }
+      ],
+      "featureList": [
+        "자동 캡처 (복사 불필요)",
+        "AI 분석 (Pro)",
+        "3중 검색과 자동 중복 제거",
+        "브라우저만이 아니라 모든 앱",
+        "로컬이라 안전합니다",
+        "설치 없는 포터블"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "WordShield"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ChatGPT 자체 기록과 무엇이 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT 기록은 자사 웹 앱 안의 대화만 기억하고, 찾기 어렵고 잃어버리기 쉽습니다. WordShield 는 입력하는 순간 프롬프트를 내 PC의 로컬 데이터베이스에 저장합니다. ChatGPT, Claude, DeepSeek, WPS AI, VS Code Copilot, Cursor 등을 지원하며 키워드 / 출처 앱 / 날짜로 검색할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 프롬프트가 서버에 업로드되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 데이터는 내 PC의 로컬 SQLite 파일(%APPDATA%/WordShield/data/)에만 있습니다. 통신할 서버가 없으므로 방화벽으로 이 exe를 차단해도 모든 기능이 동작합니다. 텔레메트리, 분석, 크래시 전송은 전혀 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "비밀번호도 캡처되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. Windows UI Automation 의 IsPassword 속성으로 비밀번호 입력란을 판별하고, 내용 기반 필터를 한 번 더 적용합니다. 비밀번호 입력란에 입력한 내용은 절대 저장되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "WeChat 등 채팅 대화도 캡처되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 채팅 앱(WeChat, QQ, DingTalk, Lark, Slack, Discord, Teams 등 총 29개), 오피스 앱(Word, Excel 등 총 20개), 민감한 앱(비밀번호 관리자, 원격 데스크톱, 터미널 등 총 25개)은 기본적으로 제외됩니다. 총 74개 앱. 개인 대화는 절대 캡처되지 않습니다. 필요하면 설정에서 원하는 앱만 직접 켤 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료 플랜의 제한은? 내 데이터를 삭제하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The free tier shows your latest 100 prompts. Older ones are folded out of view but never deleted - they stay in the local database, and upgrading makes them all visible instantly. This product sells \"never lose an AI prompt\"; deleting user data to force upgrades would destroy its own value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Windows say &quot;Windows protected your PC&quot;?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the binary is not code-signed yet (an OV certificate costs roughly 2000-4000 CNY/year). Click \"More info\" then \"Run anyway\" - it only appears once per machine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "지원하는 앱과 운영체제는?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows 10 / 11 (64비트). 포터블이라 압축만 풀면 바로 실행되며 약 120 MB입니다. 브라우저의 ChatGPT / Claude / Gemini / DeepSeek 와 함께 WPS AI, VS Code Copilot, Cursor 등 네이티브 AI 클라이언트를 지원합니다. WeChat, QQ, DingTalk, Slack, Discord, Teams, Word, Excel 등 70개 이상의 채팅·오피스 앱은 기본적으로 제외되므로 개인 대화가 캡처되지 않습니다. 필요하면 직접 켤 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #7c3aed;
+            --accent: #f59e0b;
+            --bg: #ffffff;
+            --bg-alt: #f8fafc;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --success: #10b981;
+            --radius: 12px;
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+        }
+        .dark {
+            --bg: #0f172a;
+            --bg-alt: #1e293b;
+            --text: #f1f5f9;
+            --text-light: #94a3b8;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e2e8f0;
+            z-index: 1000;
+            padding: 12px 0;
+        }
+        .dark header { background: rgba(15,23,42,0.95); border-color: #334155; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .logo span { font-size: 14px; -webkit-text-fill-color: var(--text-light); margin-left: 8px; }
+        nav { display: flex; gap: 24px; align-items: center; }
+        nav a { color: var(--text); text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .lang-toggle, .theme-toggle {
+            background: var(--bg-alt); border: 1px solid #e2e8f0;
+            padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 14px; transition: all 0.3s;
+        }
+        .dark .lang-toggle, .dark .theme-toggle { background: #1e293b; border-color: #334155; }
+        .lang-toggle:hover, .theme-toggle:hover { background: var(--primary); color: white; border-color: var(--primary); }
+
+        /* Hero */
+        .hero {
+            padding: 140px 0 80px; text-align: center;
+            background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+        }
+        .dark .hero { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .hero h1 {
+            font-size: 48px; font-weight: 900; margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .hero p { font-size: 20px; color: var(--text-light); max-width: 600px; margin: 0 auto 40px; }
+        .cta-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            padding: 16px 32px; border-radius: var(--radius); font-size: 16px; font-weight: 600;
+            text-decoration: none; transition: all 0.3s; cursor: pointer; border: none;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white; box-shadow: 0 4px 14px rgba(37,99,235,0.4);
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,99,235,0.5); }
+        .btn-secondary { background: var(--bg); color: var(--text); border: 2px solid #e2e8f0; }
+        .dark .btn-secondary { border-color: #334155; }
+        .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+
+        /* Features */
+        .features { padding: 80px 0; }
+        .section-title { text-align: center; font-size: 36px; font-weight: 800; margin-bottom: 60px; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .feature-card {
+            background: var(--bg-alt); padding: 32px; border-radius: var(--radius);
+            transition: all 0.3s; border: 1px solid transparent;
+        }
+        .dark .feature-card { background: #1e293b; }
+        .feature-card:hover { transform: translateY(-4px); border-color: var(--primary); box-shadow: var(--shadow); }
+        .feature-icon {
+            width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin-bottom: 20px;
+        }
+        .feature-card h3 { font-size: 20px; margin-bottom: 12px; }
+        .feature-card p { color: var(--text-light); font-size: 15px; }
+
+        /* Pricing */
+        .pricing { padding: 80px 0; background: var(--bg-alt); }
+        .dark .pricing { background: #1e293b; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 1180px; margin: 0 auto; }
+        .pricing-card {
+            background: var(--bg); border-radius: var(--radius); padding: 36px;
+            text-align: center; border: 2px solid #e2e8f0; transition: all 0.3s; position: relative;
+        }
+        .dark .pricing-card { background: var(--bg); border-color: #334155; }
+        .pricing-card.featured {
+            border-color: var(--primary); transform: scale(1.05);
+            box-shadow: 0 10px 40px rgba(37,99,235,0.2);
+        }
+        .popular-badge {
+            position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white; padding: 4px 20px; border-radius: 20px; font-size: 12px; font-weight: 700;
+        }
+        .pricing-card h3 { font-size: 22px; margin-bottom: 8px; }
+        .price { font-size: 48px; font-weight: 900; color: var(--primary); margin: 20px 0; }
+        .price span { font-size: 16px; color: var(--text-light); font-weight: 400; }
+        .pricing-card ul { list-style: none; margin: 24px 0; text-align: left; }
+        .pricing-card li { padding: 8px 0; color: var(--text-light); display: flex; align-items: center; gap: 10px; }
+        .pricing-card li::before { content: "✓"; color: var(--success); font-weight: 700; }
+
+        /* Seats selector */
+        .seats-selector { margin: 16px 0; }
+        .seats-selector label { display: block; font-size: 14px; color: var(--text-light); margin-bottom: 8px; }
+        .seats-selector select {
+            width: 100%; padding: 10px; border: 1px solid #e2e8f0; border-radius: 8px;
+            font-size: 15px; background: var(--bg); color: var(--text);
+        }
+        .dark .seats-selector select { border-color: #334155; }
+        .seat-price-info {
+            background: #f0f7ff; border-radius: 8px; padding: 12px; margin-top: 12px;
+            font-size: 14px; text-align: center;
+        }
+        .dark .seat-price-info { background: #1e293b; }
+
+        /* Download */
+        .download { padding: 80px 0; text-align: center; }
+        .download-box {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 20px; padding: 60px 40px; color: white; max-width: 700px; margin: 0 auto;
+        }
+        .download-box h2 { font-size: 32px; margin-bottom: 16px; }
+        .download-box p { opacity: 0.9; margin-bottom: 30px; }
+        .download-btn {
+            background: white; color: var(--primary); padding: 18px 48px;
+            border-radius: var(--radius); font-size: 18px; font-weight: 700;
+            text-decoration: none; display: inline-block; transition: all 0.3s;
+        }
+        .download-btn:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+        .download-btn-alt {
+            background: transparent; color: white; border: 2px solid rgba(255,255,255,0.6);
+            padding: 14px 32px; font-size: 15px; margin-left: 12px;
+        }
+        .download-btn-alt:hover { background: rgba(255,255,255,0.12); }
+
+
+        /* FAQ */
+        .faq { padding: 80px 0; background: var(--bg); }
+        .faq-list { max-width: 820px; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid #e2e8f0; padding: 4px 0; }
+        .dark .faq-item { border-bottom-color: #334155; }
+        .faq-q {
+            width: 100%; text-align: left; background: none; border: none;
+            cursor: pointer; padding: 20px 0; font-size: 17px; font-weight: 600;
+            color: var(--text); font-family: inherit; display: flex;
+            justify-content: space-between; align-items: center; gap: 16px;
+        }
+        .faq-q:hover { color: var(--primary); }
+        .faq-q::after { content: "+"; font-size: 22px; color: var(--primary); flex-shrink: 0; }
+        .faq-item.open .faq-q::after { content: "\2212"; }
+        .faq-a {
+            display: none; padding: 0 0 20px; color: var(--text-light);
+            line-height: 1.8; font-size: 15px;
+        }
+        .faq-item.open .faq-a { display: block; }
+
+        /* Steps */
+        .steps { padding: 60px 0; background: var(--bg-alt); }
+        .dark .steps { background: #1e293b; }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+        .step { text-align: center; }
+        .step-num {
+            width: 44px; height: 44px; border-radius: 50%; background: var(--primary);
+            color: #fff; display: flex; align-items: center; justify-content: center;
+            font-weight: 700; margin: 0 auto 14px; font-size: 18px;
+        }
+        .step h4 { font-size: 16px; margin-bottom: 8px; color: var(--text); }
+        .step p { font-size: 14px; color: var(--text-light); line-height: 1.7; }
+
+        /* Footer keywords */
+        .kw { margin-top: 16px; font-size: 12px; color: #94a3b8; line-height: 2; }
+        .kw span { margin: 0 6px; }
+
+        /* Footer */
+        footer { background: var(--bg-alt); padding: 40px 0; text-align: center; color: var(--text-light); }
+        .dark footer { background: #1e293b; }
+
+        /* Modal */
+        .modal {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); z-index: 2000; align-items: center; justify-content: center;
+        }
+        .modal.active { display: flex; }
+        .modal-content {
+            background: var(--bg); border-radius: var(--radius); padding: 40px;
+            max-width: 500px; width: 90%; position: relative; max-height: 90vh; overflow-y: auto;
+        }
+        .dark .modal-content { background: #1e293b; }
+        .close-modal {
+            position: absolute; top: 16px; right: 16px; background: none; border: none;
+            font-size: 24px; cursor: pointer; color: var(--text-light);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+        .form-group input, .form-group select {
+            width: 100%; padding: 12px 16px; border: 1px solid #e2e8f0; border-radius: 8px;
+            font-size: 16px; background: var(--bg); color: var(--text);
+        }
+        .dark .form-group input, .dark .form-group select { border-color: #334155; }
+
+        .payment-qr { text-align: center; margin: 20px 0; }
+        .payment-qr img { width: 220px; height: 220px; border-radius: 12px; border: 2px solid #e2e8f0; }
+        .dark .payment-qr img { border-color: #334155; }
+        .payment-note { font-size: 13px; color: var(--text-light); text-align: center; margin-top: 12px; line-height: 1.8; }
+        .payment-note strong { color: var(--primary); }
+        .paypal-section {
+            background: #f0f7ff; border-radius: 8px; padding: 16px; margin-top: 16px; text-align: center;
+        }
+        .dark .paypal-section { background: #1e293b; }
+        .paypal-section a { color: var(--primary); font-weight: 600; text-decoration: none; }
+        .pay-success-btn {
+            display: block; width: 100%; padding: 12px; background: var(--success);
+            color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 600;
+            cursor: pointer; margin-top: 16px;
+        }
+        .pay-success-btn:hover { opacity: 0.9; }
+
+        .method-toggle { text-align: center; margin-bottom: 16px; }
+        .method-btn {
+            padding: 8px 24px; border-radius: 20px; border: 2px solid var(--primary);
+            background: var(--primary); color: white; font-weight: 600; cursor: pointer; margin: 0 4px;
+        }
+        .method-btn.outline {
+            background: transparent; color: var(--text); border-color: #e2e8f0;
+        }
+        .dark .method-btn.outline { border-color: #334155; }
+
+        .license-received {
+            background: linear-gradient(135deg, #d1fae5, #a7f3d0); border-radius: 12px;
+            padding: 24px; text-align: center; margin-top: 16px;
+        }
+        .dark .license-received { background: linear-gradient(135deg, #065f46, #047857); }
+        .license-key-display {
+            font-size: 24px; font-weight: 800; color: var(--primary);
+            letter-spacing: 2px; margin: 12px 0; font-family: monospace;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            nav { gap: 12px; }
+            .pricing-card.featured { transform: scale(1); }
+        }
+            
+        /* 语言切换（真实链接，爬虫可跟踪） */
+        .lang-links { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+        .lang-link {
+            font-size: 13px; color: var(--text-light); text-decoration: none;
+            padding: 3px 7px; border-radius: 6px;
+        }
+        .lang-link:hover { color: var(--primary); background: var(--bg-alt); }
+        .lang-link.on { color: #fff; background: var(--primary); font-weight: 600; }
+        /* 界面预览 */
+        .shots { padding: 80px 0; background: var(--bg); }
+        .shots-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; }
+        .shots-grid figure { margin: 0; }
+        .shots-grid img {
+            width: 100%; height: auto; border-radius: var(--radius);
+            border: 1px solid #e2e8f0; box-shadow: var(--shadow); display: block;
+        }
+        .dark .shots-grid img { border-color: #334155; }
+        .shots-grid figcaption {
+            margin-top: 12px; font-size: 14px; color: var(--text-light); text-align: center;
+        }
+        .paypal-pay-btn {
+            display: inline-block; margin: 14px 0 4px; padding: 14px 32px;
+            background: #0070ba; color: #fff !important; border-radius: var(--radius);
+            font-size: 17px; font-weight: 700; text-decoration: none;
+        }
+        .paypal-pay-btn:hover { background: #005c99; }
+
+        .lang-banner {
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 3000;
+            background: #1e293b; color: #f1f5f9; padding: 10px 16px;
+            font-size: 14px; text-align: center;
+        }
+        .lang-banner a { color: #93c5fd; font-weight: 600; }
+        .lang-banner button {
+            background: none; border: 1px solid #64748b; color: #cbd5e1;
+            border-radius: 6px; padding: 2px 8px; margin-left: 8px; cursor: pointer;
+        }
+                #wechat-section { display: none !important; }
+        .method-toggle { display: none !important; }
+        #paypal-section { display: block !important; }
+        </style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo">词盾 <span>WordShield</span></div>
+            <nav>
+                <a href="#features" data-zh="功能特性" data-en="Features">기능</a>
+                <a href="#pricing" data-zh="定价方案" data-en="Pricing">가격</a>
+                <a href="#faq" data-zh="常见问题" data-en="FAQ">자주 묻는 질문</a>
+            <a href="#download" data-zh="立即下载" data-en="Download">다운로드</a>
+                <div class="lang-links"><a class="lang-link on" href="index.html" hreflang="en" lang="en">English</a> <a class="lang-link" href="zh.html" hreflang="zh" lang="zh">中文</a> <a class="lang-link" href="es.html" hreflang="es" lang="es">Español</a> <a class="lang-link" href="pt.html" hreflang="pt" lang="pt">Português</a> <a class="lang-link" href="de.html" hreflang="de" lang="de">Deutsch</a> <a class="lang-link" href="fr.html" hreflang="fr" lang="fr">Français</a></div>
+                <button class="theme-toggle" onclick="toggleTheme()">🌙/☀️</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1 data-zh="智能提示词管理器" data-en="Smart Prompt Manager">스마트 프롬프트 관리자</h1>
+            <p data-zh="词盾 · WordShield — 你输入给 AI 的每一句话，都不会再丢。自动捕获、本地存储、一键找回。"
+               data-en="WordShield - Never lose an AI prompt again. Auto-capture, local storage, one-click retrieval.">WordShield — AI 프롬프트를 다시는 잃어버리지 마세요. 자동 캡처, 로컬 저장, 검색 한 번으로 찾을 수 있습니다.</p>
+            <div class="cta-group">
+                <a href="#download" class="btn btn-primary" data-zh="免费下载" data-en="Free Download">무료 다운로드</a>
+                <a href="#features" class="btn btn-secondary" data-zh="了解更多" data-en="Learn More">자세히 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title" data-zh="核心功能" data-en="Core Features">주요 기능</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⌨️</div>
+                    <h3 data-zh="自动捕获（无需手动复制）" data-en="Automatic Capture (no manual copy)">자동 캡처 (복사 불필요)</h3>
+                    <p data-zh="在你输入 AI 提示词时自动记录，不用手动复制粘贴。中文用 UIA 直读控件文本，不会拼成拼音；密码框永不采集。"
+                       data-en="Records prompts as you type - no copy-paste needed. Chinese is read straight from the control, never garbled into pinyin. Password fields are never captured.">입력하는 순간 기록합니다. 복사·붙여넣기가 필요 없습니다. 중국어·한국어도 컨트롤에서 직접 읽어 오므로 깨지지 않습니다. 비밀번호 입력란은 절대 기록하지 않습니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3 data-zh="AI 智能解读（专业版）" data-en="AI Analysis (Pro)">AI 분석 (Pro)</h3>
+                    <p data-zh="5 种分析维度 × 6 种分析范围。内置引擎开箱即用，也可以填自己的模型 Key。"
+                       data-en="5 analysis dimensions x 6 scopes. Built-in engine works out of the box, or bring your own API key.">분석 차원 5가지 × 범위 6가지. 내장 엔진으로 바로 쓸 수 있고, 원하는 API 키를 직접 넣을 수도 있습니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📁</div>
+                    <h3 data-zh="三重检索 · 自动去重" data-en="Triple Search & Auto-Dedupe">3중 검색과 자동 중복 제거</h3>
+                    <p data-zh="按关键词 / 来源应用 / 日期三重检索；自动去重分三层：完全相同、包含升级、近似吸收。"
+                       data-en="Search by keyword / source app / date. Three-layer auto-dedupe: exact match, containment upgrade, near-duplicate absorb.">키워드 / 출처 앱 / 날짜로 검색. 자동 중복 제거는 3단계: 완전 일치, 포함 관계 통합, 유사 항목 흡수.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 data-zh="跨应用 · 含桌面客户端" data-en="Every App, Not Just Browsers">브라우저만이 아니라 모든 앱</h3>
+                    <p data-zh="不止网页里的 ChatGPT / Claude / Gemini，WPS AI、VS Code Copilot、Cursor 和各类 AI 客户端的输入同样抓得到。"
+                       data-en="Not just ChatGPT / Claude / Gemini in the browser - WPS AI, VS Code Copilot, Cursor and native AI clients are covered too.">브라우저의 ChatGPT / Claude / Gemini 뿐 아니라 WPS AI, VS Code Copilot, Cursor 같은 네이티브 AI 클라이언트도 지원합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 data-zh="本地安全" data-en="Local Security">로컬이라 안전합니다</h3>
+                    <p data-zh="数据只存在你自己电脑的 SQLite 文件里（%APPDATA%/WordShield/data/），没有任何服务器可连。用防火墙封死这个 exe，所有功能照常工作。"
+                       data-en="Data lives only in a local SQLite file on your PC (%APPDATA%/WordShield/data/). There is no server to talk to - block this exe in your firewall and every feature still works.">데이터는 내 PC의 로컬 SQLite 파일(%APPDATA%/WordShield/data/)에만 저장됩니다. 통신할 서버가 아예 없습니다. 방화벽으로 이 exe를 차단해도 모든 기능이 그대로 동작합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 data-zh="绿色版 · 免安装" data-en="Portable - No Installer">설치 없는 포터블</h3>
+                    <p data-zh="解压即用，无需安装、无需管理员权限。后台静默运行，托盘常驻，解压后约 120 MB。"
+                       data-en="Unzip and run - no installer, no admin rights. Runs quietly in the system tray. About 120 MB unpacked.">압축을 풀고 실행하면 끝. 설치 프로그램도, 관리자 권한도 필요 없습니다. 시스템 트레이에서 조용히 상주합니다. 압축 해제 후 약 120 MB.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="shots" id="screenshots">
+        <div class="container">
+            <h2 class="section-title" data-zh="界面预览" data-en="See It in Action">실제 화면</h2>
+            <div class="shots-grid">
+                <figure>
+                    <img src="screenshots/shot_main.png" loading="lazy"
+                         
+                         data-alt-zh="词盾主界面：按时间列出捕获到的提示词，标注来源应用"
+                         data-alt-en="WordShield main window listing captured prompts with source app and timestamp" alt="WordShield main window listing captured prompts with source app and timestamp">
+                    <figcaption data-zh="捕获列表：每条提示词都标了来源应用与时间"
+                                data-en="Capture list: every prompt tagged with source app and time">캡처 목록: 출처 앱과 시간이 함께 표시됩니다</figcaption>
+                </figure>
+                <figure>
+                    <img src="screenshots/shot_upgrade.png" loading="lazy"
+                         
+                         data-alt-zh="词盾升级弹窗：四档套餐对比与授权码激活"
+                         data-alt-en="WordShield upgrade dialog comparing plans and activating a license" alt="WordShield upgrade dialog comparing plans and activating a license">
+                    <figcaption data-zh="四档套餐对比，授权码在软件内直接激活"
+                                data-en="All four plans, activate your license right inside the app">네 가지 플랜, 앱 안에서 바로 라이선스 인증</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-zh="选择适合你的方案" data-en="Choose Your Plan">플랜 선택</h2>
+            <div class="pricing-grid">
+                <!-- 免费版 -->
+                <div class="pricing-card">
+                    <h3 data-zh="免费版" data-en="Free">무료</h3>
+                    <div class="price">¥0<span data-zh="/永久" data-en="/forever">/계속</span></div>
+                    <ul>
+                        <li data-zh="AI 类应用提示词自动捕获" data-en="Automatic capture from AI apps">AI 앱에서 자동 캡처</li>
+                        <li data-zh="可查看最近100条（更早的已折叠，未删除）" data-en="View latest 100 (older ones folded, never deleted)">최근 100건 표시 (오래된 항목은 접힐 뿐 삭제되지 않습니다)</li>
+                        <li data-zh="本地永久存储（数据只在你自己电脑）" data-en="Local storage - your data never leaves your PC">로컬 저장 — 데이터는 PC 밖으로 나가지 않습니다</li>
+                        <li data-zh="关键词 / 来源 / 日期 三重检索" data-en="Search by keyword / source app / date">키워드 / 출처 / 날짜로 검색</li>
+                        <li data-zh="自动去重：完全相同 · 包含升级 · 近似吸收" data-en="Auto-dedupe: exact / containment / near-duplicate">자동 중복 제거: 완전 일치 / 포함 / 유사</li>
+                        <li data-zh="网盘目录跨设备同步（记录级合并）" data-en="Cross-device sync via cloud folder (record-level merge)">클라우드 폴더로 여러 기기 동기화 (레코드 단위 병합)</li>
+                    </ul>
+                    <button class="btn btn-secondary" onclick="showModal('free')" data-zh="立即使用" data-en="Get Started">시작하기</button>
+                </div>
+
+                <!-- 专业版 -->
+                <div class="pricing-card">
+                    <h3 data-zh="专业版" data-en="Pro">Pro</h3>
+                    <div class="price" id="pro-price">¥99<span data-zh="/年" data-en="/year">/년</span></div>
+                    <ul>
+                        <li data-zh="捕获所有应用（不限 AI 白名单）" data-en="Capture every app (not just the AI whitelist)">AI 화이트리스트가 아닌 모든 앱 캡처</li>
+                        <li data-zh="AI 智能解读（5 维度 × 6 范围）" data-en="AI analysis (5 dimensions x 6 scopes)">AI 분석 (차원 5 × 범위 6)</li>
+                        <li data-zh="去重进阶：相似度 / 跨来源 / 阈值可调" data-en="Advanced dedupe: similarity / cross-source / adjustable threshold">고급 중복 제거: 유사도 / 출처 교차 / 임계값 조절</li>
+                        <li data-zh="内置 AI 引擎开箱即用，也可填自己的 Key" data-en="Built-in engine ready, or bring your own API key">내장 엔진 바로 사용, 또는 직접 API 키 설정</li>
+                        <li data-zh="开机自启、数据目录等全部设置项" data-en="All settings incl. autostart and data folder">자동 시작·데이터 폴더 등 모든 설정</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="showModal('pro')" data-zh="立即升级" data-en="Upgrade Now">지금 업그레이드</button>
+                </div>
+
+                <!-- 终身版：一次买断，永不续费（最强差异化） -->
+                <div class="pricing-card featured">
+                    <div class="popular-badge" data-zh="一次付费·永久使用" data-en="Best Value · Pay Once">최고의 가치 · 한 번 결제</div>
+                    <h3 data-zh="终身版" data-en="Lifetime">Lifetime</h3>
+                    <div class="price" id="lifetime-price">¥199<span data-zh=" 一次性" data-en=" one-time"> 일회 결제</span></div>
+                    <ul>
+                        <li data-zh="专业版全部功能" data-en="All Pro features">Pro의 모든 기능</li>
+                        <li data-zh="买断，永不续费" data-en="Own it forever, no renewal">영구 소장, 갱신 없음</li>
+                        <li data-zh="全部记录永久可见" data-en="All records visible forever">모든 기록이 계속 표시됩니다</li>
+                        <li data-zh="换电脑可重新签发授权" data-en="Re-issuable if you change your PC">PC를 바꿔도 재발급 가능</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="showModal('lifetime')" data-zh="立即买断" data-en="Buy Lifetime">Lifetime 구매</button>
+                </div>
+
+                <!-- 企业版 -->
+                <div class="pricing-card">
+                    <h3 data-zh="企业版" data-en="Enterprise">Enterprise</h3>
+                    <div class="price" id="ent-price">¥299<span data-zh="/年起" data-en="/year from">/년~</span></div>
+                    <ul>
+                        <li data-zh="专业版全部功能" data-en="All Pro features">Pro의 모든 기능</li>
+                        <li data-zh="AI解读无限制" data-en="Unlimited AI analysis">AI 분석 무제한</li>
+                        <li data-zh="按授权终端数量阶梯定价" data-en="Tiered pricing by licensed devices">라이선스 기기 수에 따른 단계별 가격</li>
+                        <li data-zh="优先技术支持" data-en="Priority support">우선 지원</li>
+                        <li data-zh="团队空间 / API 接入：规划中，欢迎先沟通" data-en="Team space / API access: coming soon - talk to us">팀 스페이스 / API 연동: 준비 중 — 문의해 주세요</li>
+                    </ul>
+                    <div class="seats-selector">
+                        <label data-zh="授权终端数量" data-en="Number of Seats">라이선스 수</label>
+                        <select id="seats-select" onchange="updateSeatPrice()">
+                            <option value="1">1-5 seats</option>
+                            <option value="2">6-10 seats</option>
+                            <option value="3">11-20 seats</option>
+                            <option value="4">21-50 seats</option>
+                            <option value="5">50+ 台（定制）</option>
+                        </select>
+                    </div>
+                    <div class="seat-price-info" id="seat-price-info">
+                        <span data-zh="¥299/年 | $299/年" data-en="¥299/year | $299/year">$299/년~</span>
+                    </div>
+                    <button class="btn btn-secondary" onclick="showModal('enterprise')" data-zh="联系我们" data-en="Contact Us">문의하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="download" id="download">
+        <div class="container">
+            <div class="download-box">
+                <h2 data-zh="开始使用词盾" data-en="Get Started with WordShield">WordShield 시작하기</h2>
+                <p data-zh="免费下载，安装即用，提升您的AI工作效率"
+                   data-en="Free download, install and use immediately, boost your AI productivity">무료 다운로드로 바로 사용하고 AI 작업 효율을 높이세요</p>
+                <a id="dlGlobal" href="https://pub-349e4e91afbd410b9fa5bef7ec1a36cc.r2.dev/WordShield_v1.14.0.zip" class="download-btn" data-zh="📥 Windows版下载 v1.14.0" data-en="📥 Windows Download v1.14.0">📥 Windows 버전 다운로드 v1.14.0</a>
+                <a id="dlCn" href="#download" class="download-btn download-btn-alt" style="display:none"
+                   data-zh="🇨🇳 国内高速下载（腾讯云）" data-en="🇨🇳 China mirror">🇨🇳 중국 미러</a>
+                <br><br>
+                <small data-zh="支持 Windows 10/11 64位 | 50.0 MB | 绿色版，无需安装 | 数据100%存本地，零联网"
+                       data-en="Windows 10/11 64-bit | 50.0 MB | Portable, no install | 100% local, zero network">Windows 10/11 64비트 | 50.0 MB | 포터블, 설치 없음 | 100% 로컬, 네트워크 사용 없음</small>
+                <p style="margin-top:14px;font-size:14px;opacity:.95">
+                    <span data-zh="付费后授权码自动发到你的 PayPal 邮箱（发件人 yaif7663@agent.qq.com）"
+                          data-en="After payment, your key is emailed to your PayPal address (from yaif7663@agent.qq.com)">결제 후 라이선스 키가 PayPal 이메일 주소로 발송됩니다 (발신: yaif7663@agent.qq.com)</span>
+                </p>
+                <br>
+                <small>
+                    <a href="https://wordshield.app.workbuddy.host/" target="_blank"
+                       style="color:inherit;text-decoration:underline"
+                       data-zh="GitHub 项目页 / 备用下载"
+                       data-en="GitHub project page / mirror download">GitHub 프로젝트 페이지 / 미러 다운로드</a>
+                </small>
+
+                <div class="av-note" style="margin-top:18px;padding:14px 16px;border-radius:10px;background:rgba(255,255,255,.10);border-left:3px solid #f59e0b;text-align:left;font-size:13px;line-height:1.75">
+                    <strong style="color:#fbbf24"
+                            data-zh="⚠️ 杀毒软件误报说明"
+                            data-en="⚠️ Antivirus false-positive notice">⚠️ 백신 오탐 안내</strong>
+                    <p style="margin:8px 0 0;opacity:.95"
+                       data-zh="词盾需要读取输入控件（与输入法、按键类工具同族行为），且安装包暂未做代码签名，360 等部分杀软会按启发式规则报「木马/风险」。这是误报：词盾零网络调用，用防火墙封死出站连接后所有功能照常工作，不存在任何外传行为。"
+                       data-en="WordShield reads text input controls (the same family of behaviour as input-method and keystroke tools), and the installer is not code-signed yet, so some antivirus products (e.g. 360) flag it heuristically as a trojan/risk. This is a false positive: WordShield makes zero network calls — block it in your firewall and every feature still works. Nothing is ever transmitted off your PC.">WordShield는 텍스트 입력 컨트롤을 읽습니다(입력기 및 키 입력 도구와 동일한 계열의 동작입니다). 또한 설치 프로그램에 아직 코드 서명이 되어 있지 않아 일부 백신(예: 360)이 경험적 규칙으로 이를 트로이목마/위험으로 표시합니다. 이는 오탐입니다. WordShield는 네트워크 호출을 전혀 하지 않습니다. 방화벽에서 차단해도 모든 기능이 정상적으로 작동하며, 사용자의 PC 밖으로 전송되는 것은 아무것도 없습니다.</p>
+                    <p style="margin:10px 0 4px;opacity:.95"
+                       data-zh="SHA-256 校验值（请核验下载包）："
+                       data-en="SHA-256 checksum (please verify your download):">SHA-256 체크섬(다운로드한 파일을 확인하세요):</p>
+                    <code id="dlSha" style="display:block;word-break:break-all;background:rgba(0,0,0,.25);padding:6px 8px;border-radius:6px;font-size:12px"></code>
+                    <p style="margin:10px 0 4px;opacity:.95"
+                       data-zh="核验命令（PowerShell）："
+                       data-en="Verify with PowerShell:">PowerShell로 확인하기:</p>
+                    <code id="dlVerifyCmd" style="display:block;word-break:break-all;background:rgba(0,0,0,.25);padding:6px 8px;border-radius:6px;font-size:12px"></code>
+                    <p style="margin:10px 0 0;opacity:.9"
+                       data-zh="如被拦截，请把词盾加入杀软信任区。根本解决办法是给安装包做代码签名，正在推进中。"
+                       data-en="If blocked, add WordShield to your antivirus allowlist. The permanent fix is code signing the installer, which is in progress.">차단된 경우 WordShield를 백신 허용 목록에 추가하세요. 근본적인 해결책은 설치 프로그램에 코드 서명을 하는 것이며, 현재 진행 중입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-zh="常见问题" data-en="FAQ">자주 묻는 질문</h2>
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="词盾和 ChatGPT 自带的对话历史有什么区别？"
+                            data-en="How is this different from ChatGPT's own history?">ChatGPT 자체 기록과 무엇이 다른가요?</button>
+                    <div class="faq-a" data-zh="ChatGPT 只能记住它自己网页里的对话，而且经常翻不到、会丢。词盾在你输入提示词的那一刻就把它存进你自己电脑的本地数据库，覆盖 ChatGPT、Claude、DeepSeek、豆包、WPS AI、VS Code Copilot、Cursor 等所有应用，按关键词 / 来源 / 日期三重检索，随时找回。"
+                         data-en="ChatGPT only remembers conversations inside its own web app - and they are hard to find and easy to lose. WordShield saves each prompt to a local database on your own PC the moment you type it, covering ChatGPT, Claude, DeepSeek, WPS AI, VS Code Copilot, Cursor and more, searchable by keyword / source app / date.">ChatGPT 기록은 자사 웹 앱 안의 대화만 기억하고, 찾기 어렵고 잃어버리기 쉽습니다. WordShield 는 입력하는 순간 프롬프트를 내 PC의 로컬 데이터베이스에 저장합니다. ChatGPT, Claude, DeepSeek, WPS AI, VS Code Copilot, Cursor 등을 지원하며 키워드 / 출처 앱 / 날짜로 검색할 수 있습니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="我的提示词会上传到服务器吗？"
+                            data-en="Are my prompts uploaded to a server?">내 프롬프트가 서버에 업로드되나요?</button>
+                    <div class="faq-a" data-zh="不会。数据只存在你自己电脑的本地 SQLite 文件里（%APPDATA%/WordShield/data/），软件没有任何服务器可连。你可以用防火墙把它所有出站连接封死，所有功能照常工作。无遥测、无统计、无崩溃上报。"
+                         data-en="No. Data lives only in a local SQLite file on your PC (%APPDATA%/WordShield/data/). There is no server to talk to - block this exe in your firewall and every feature still works. No telemetry, no analytics, no crash reporting.">아니요. 데이터는 내 PC의 로컬 SQLite 파일(%APPDATA%/WordShield/data/)에만 있습니다. 통신할 서버가 없으므로 방화벽으로 이 exe를 차단해도 모든 기능이 동작합니다. 텔레메트리, 분석, 크래시 전송은 전혀 없습니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="会记录我的密码吗？"
+                            data-en="Will it capture my passwords?">비밀번호도 캡처되나요?</button>
+                    <div class="faq-a" data-zh="不会。程序用 Windows UI Automation 的 IsPassword 属性判定密码框，并做内容级二次过滤，密码框里的输入永不入库。"
+                         data-en="No. It uses the Windows UI Automation IsPassword property to detect password fields, plus a second content-level filter. Nothing typed into a password box is ever stored.">아니요. Windows UI Automation 의 IsPassword 속성으로 비밀번호 입력란을 판별하고, 내용 기반 필터를 한 번 더 적용합니다. 비밀번호 입력란에 입력한 내용은 절대 저장되지 않습니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="会抓走我的微信 / QQ 聊天记录吗？"
+                            data-en="Will it capture my WeChat / chat conversations?">WeChat 등 채팅 대화도 캡처되나요?</button>
+                    <div class="faq-a" data-zh="不会。微信、QQ、钉钉、飞书、Slack、Discord、Teams 等 29 个聊天类应用，Word、Excel 等 20 个办公类应用，以及密码管理器、远程桌面、终端等 25 个隐私类应用，共 74 个默认排除，你的私人对话一条都不会被抓。确实需要时可以在设置里手动打开。"
+                         data-en="No. Chat apps (WeChat, QQ, DingTalk, Lark, Slack, Discord, Teams and 29 in total), office apps (Word, Excel and 20 in total) and privacy-sensitive apps (password managers, remote desktop, terminals - 25 in total) are excluded by default: 74 apps in all. Your private conversations are never captured. You can enable any app manually in Settings if you actually want to.">아니요. 채팅 앱(WeChat, QQ, DingTalk, Lark, Slack, Discord, Teams 등 총 29개), 오피스 앱(Word, Excel 등 총 20개), 민감한 앱(비밀번호 관리자, 원격 데스크톱, 터미널 등 총 25개)은 기본적으로 제외됩니다. 총 74개 앱. 개인 대화는 절대 캡처되지 않습니다. 필요하면 설정에서 원하는 앱만 직접 켤 수 있습니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="免费版有什么限制？会删我的数据吗？"
+                            data-en="What are the free tier limits? Will you delete my data?">무료 플랜의 제한은? 내 데이터를 삭제하나요?</button>
+                    <div class="faq-a" data-zh="免费版可以查看最近 100 条提示词，更早的记录只是从视图折叠，<strong>一条都不会删除</strong>——全部完整保留在本地数据库里，升级后立刻全部可见。本软件卖的就是「AI 输入永不丢失」，为了催付费去删用户数据是自毁招牌。"
+                         data-en="The free tier shows your latest 100 prompts. Older ones are folded out of view but <strong>never deleted</strong> - they stay in the local database, and upgrading makes them all visible instantly. This product sells &quot;never lose an AI prompt&quot;; deleting user data to force upgrades would destroy its own value.">무료 플랜에서는 최근 100건을 표시합니다. 오래된 항목은 화면에서 접힐 뿐 <strong>절대 삭제되지 않습니다</strong>. 로컬 데이터베이스에 그대로 남아 있고, 업그레이드하면 즉시 모두 볼 수 있습니다. 이 제품은 "AI 프롬프트를 잃어버리지 않는 것"을 팝니다. 업그레이드를 강제하려고 사용자 데이터를 지우는 것은 스스로의 가치를 파괴하는 일입니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="为什么 Windows 提示「已保护你的电脑」？"
+                            data-en="Why does Windows say &quot;Windows protected your PC&quot;?">Windows 가 "PC가 보호되었습니다"라고 하는 이유는?</button>
+                    <div class="faq-a" data-zh="因为程序暂未购买代码签名证书（OV 证书约 2000–4000 元/年）。点「更多信息」→「仍要运行」即可，同一台电脑只出现一次。"
+                         data-en="Because the binary is not code-signed yet (an OV certificate costs roughly 2000-4000 CNY/year). Click &quot;More info&quot; then &quot;Run anyway&quot; - it only appears once per machine.">실행 파일에 아직 코드 서명이 없기 때문입니다 (OV 인증서는 연간 약 2000~4000위안). "추가 정보" → "실행"을 클릭하세요. 컴퓨터 한 대당 한 번만 표시됩니다.</div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-q" data-zh="支持哪些应用和系统？"
+                            data-en="Which apps and systems are supported?">지원하는 앱과 운영체제는?</button>
+                    <div class="faq-a" data-zh="Windows 10 / 11（64 位）。绿色版无需安装，解压即用，约 120 MB。覆盖浏览器里的 ChatGPT / Claude / Gemini / DeepSeek 等，也覆盖 WPS AI、VS Code Copilot、Cursor 及各类原生 AI 客户端。微信、QQ、钉钉、飞书、Slack、Discord、Teams、Word、Excel 等 70+ 聊天与办公软件默认排除，你的私人对话一条都不会被抓；需要时可以手动打开。"
+                         data-en="Windows 10 / 11 (64-bit). Portable - unzip and run, about 120 MB. Covers ChatGPT / Claude / Gemini / DeepSeek in the browser, plus WPS AI, VS Code Copilot, Cursor and native AI clients. Chat and office apps - WeChat, QQ, DingTalk, Slack, Discord, Teams, Word, Excel and 70+ more - are excluded by default, so private conversations are never captured. You can enable any of them manually.">Windows 10 / 11 (64비트). 포터블이라 압축만 풀면 바로 실행되며 약 120 MB입니다. 브라우저의 ChatGPT / Claude / Gemini / DeepSeek 와 함께 WPS AI, VS Code Copilot, Cursor 등 네이티브 AI 클라이언트를 지원합니다. WeChat, QQ, DingTalk, Slack, Discord, Teams, Word, Excel 등 70개 이상의 채팅·오피스 앱은 기본적으로 제외되므로 개인 대화가 캡처되지 않습니다. 필요하면 직접 켤 수 있습니다.</div>
+                </div>
+                    <div class="faq-item">
+                        <button class="faq-q" data-zh="付款后我怎么收到授权码？"
+                                data-en="How do I receive my license key after paying?">결제 후 라이선스 키는 어떻게 받나요?</button>
+                        <div class="faq-a" data-zh="授权码会发送到你付款所用的 PayPal 邮箱，发件人是 yaif7663@agent.qq.com，通常几分钟内送达，最长不超过 24 小时。没收到先看垃圾邮件箱；仍然没有就直接发邮件到 yaif7663@agent.qq.com，附上你的 PayPal 交易号，我会立刻补发。"
+                             data-en="Your license key is emailed to the address tied to your PayPal payment, from yaif7663@agent.qq.com - usually within minutes, always within 24 hours. If it doesn't arrive, check your spam folder. Still nothing? Email yaif7663@agent.qq.com with your PayPal transaction ID and I'll resend it right away.">라이선스 키는 PayPal 결제에 연결된 이메일 주소로 yaif7663@agent.qq.com 에서 발송됩니다. 보통 몇 분 이내, 늦어도 24시간 이내입니다. 오지 않으면 스팸함을 확인해 주세요. 그래도 없다면 PayPal 거래 ID와 함께 yaif7663@agent.qq.com 으로 메일을 보내 주세요. 바로 다시 보내드립니다.</div>
+                    </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="steps">
+        <div class="container">
+            <h2 class="section-title" data-zh="三步开始用" data-en="Get Started in 3 Steps">3단계로 시작하기</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h4 data-zh="下载解压" data-en="Download &amp; unzip">다운로드 후 압축 해제</h4>
+                    <p data-zh="下载 50.0 MB 压缩包，解压到任意目录" data-en="Download the 50.0 MB zip, unzip anywhere">50.0 MB zip을 내려받아 원하는 곳에 압축 해제</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h4 data-zh="双击运行" data-en="Run it">실행하기</h4>
+                    <p data-zh="双击 exe 即用，无需安装、无需注册。首次弹出蓝色提示点「更多信息 → 仍要运行」"
+                       data-en="Double-click the exe - no install, no signup. On first run click &quot;More info → Run anyway&quot;">exe를 더블클릭. 설치 없음, 가입 없음. 처음 실행 시 "추가 정보 → 실행" 클릭</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h4 data-zh="照常干活" data-en="Just work">그냥 평소처럼</h4>
+                    <p data-zh="之后你照常在 ChatGPT / Claude / Cursor 里输入，词盾在后台自动保存，需要时搜索找回"
+                       data-en="Keep typing in ChatGPT / Claude / Cursor as usual - WordShield saves it in the background and finds it when you search">ChatGPT / Claude / Cursor 에 평소처럼 입력하면 됩니다. WordShield 가 백그라운드에서 저장하고, 검색하면 찾아줍니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-zh="© 2026 词盾 WordShield · 提示词智能管理器 · All Rights Reserved"
+               data-en="© 2026 WordShield · Smart Prompt Manager · All Rights Reserved">© 2026 WordShield · 스마트 프롬프트 관리자 · All Rights Reserved</p>
+            <p style="margin-top:12px;font-size:13px">
+                <a href="/about.html" data-zh="关于我们" data-en="About" style="color:var(--text-light);margin:0 8px;text-decoration:none">소개</a>
+                <span style="color:#cbd5e1">|</span>
+                <a href="/privacy.html" data-zh="隐私政策" data-en="Privacy Policy" style="color:var(--text-light);margin:0 8px;text-decoration:none">개인정보 처리방침</a>
+            </p>
+            <p class="kw">
+                <span>save AI prompts</span>·<span>prompt manager for Windows</span>·<span>auto-save ChatGPT prompts</span>·<span>Claude prompt backup</span>·
+                <span>local prompt library</span>·<span>prompt deduplication</span>·<span>offline prompt manager</span>·<span>no cloud, no subscription</span>
+            </p>
+            
+        </div>
+    
+            <p style="margin-top:14px;font-size:13px;color:#94a3b8">
+                Guides:
+                <a href="/compare.html" style="color:inherit">WordShield vs Pieces vs Chat Memo</a> ·
+                <a href="/how-to-save-ai-prompts.html" style="color:inherit">How to save ChatGPT prompts automatically</a>
+            </p>
+        </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">×</button>
+            <h2 id="modal-title" data-zh="升级专业版" data-en="Upgrade to Pro">Pro로 업그레이드</h2>
+            <p id="modal-price" style="color:var(--primary);font-size:20px;font-weight:700;margin:8px 0 20px"></p>
+
+            <!-- 支付区域 -->
+            <div id="payment-area" style="display:none">
+                <!-- 支付方式切换 -->
+                <div class="method-toggle">
+                    <button id="btn-wechat" class="method-btn" onclick="switchPayment('wechat')">💬 WeChat Pay</button>
+                    <button id="btn-paypal" class="method-btn outline" onclick="switchPayment('paypal')">🅿️ PayPal</button>
+                </div>
+
+                <!-- 微信收款码 -->
+                <div id="wechat-section">
+                    <div class="payment-qr">
+                        <img src="qrcode_wx.png" alt="WeChat Pay QR code">
+                        <div class="payment-note">
+                            <strong data-zh="微信扫码支付" data-en="Scan with WeChat">WeChat 으로 스캔</strong><br>
+                            <span data-zh="扫码后请留下邮箱，我们将发送授权码至您的邮箱"
+                                  data-en="Please leave your email after payment. License key will be sent to your email.">결제 후 이메일 주소를 알려주세요. 라이선스 키를 이메일로 보내드립니다.</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-zh="您的邮箱（用于发送授权码）" data-en="Your Email (for license key)">이메일 주소 (라이선스 키 수신용)</label>
+                        <input type="email" id="user-email" placeholder="name@example.com">
+                    </div>
+                    <button class="pay-success-btn" onclick="confirmPaid()" data-zh="✅ 我已付款，提交邮箱" data-en="✅ Paid, Submit Email">✅ 결제 완료, 이메일 보내기</button>
+                </div>
+
+                    <p class="payment-note" style="margin-top:14px"
+                       data-zh="国内用户请注意：微信/支付宝收款无法自动核对，付款后请务必把邮箱发到 yaif7663@agent.qq.com，我们会人工补发授权码。"
+                       data-en="Note for Chinese users: WeChat / Alipay payments cannot be matched automatically. After paying, please email your address to yaif7663@agent.qq.com so we can send the license key.">중국 사용자 안내: WeChat / 알리페이 결제는 자동으로 확인할 수 없습니다. 결제 후 이메일 주소를 yaif7663@agent.qq.com 으로 보내주시면 라이선스 키를 발송해 드립니다.</p>
+
+                <!-- PayPal 支付（海外）：走真实付款链接，付完自动发码 -->
+                <div id="paypal-section" style="display:none">
+                    <div class="paypal-section">
+                        <p data-zh="海外用户使用 PayPal 支付" data-en="International users pay via PayPal">해외 사용자는 PayPal 로 결제합니다</p>
+                        <a id="paypal-pay-btn" class="paypal-pay-btn" href="#" target="_blank" rel="noopener"
+                           data-zh="🅿️ 用 PayPal 付款" data-en="🅿️ Pay with PayPal">🅿️ PayPal 로 결제</a>
+                        <p class="payment-note"
+                           data-zh="付款后授权码会&nbsp;<b>自动发送</b>&nbsp;到你 PayPal 账户的邮箱，通常几分钟内到达（发件人 yaif7663@agent.qq.com）。<br>你不需要做任何额外操作。"
+                           data-en="Your license key is emailed to your PayPal address automatically - usually within minutes (from yaif7663@agent.qq.com).<br>No extra step needed on your side.">라이선스 키가 PayPal 이메일 주소로 자동 발송됩니다 (발신: yaif7663@agent.qq.com). 보통 몇 분 이내입니다.<br>별도로 하실 일은 없습니다.</p>
+                    </div>
+                    <p class="payment-note" style="margin-top:14px"
+                       data-zh="超过 30 分钟没收到？请查垃圾邮件箱；仍没有就发邮件到 yaif7663@agent.qq.com，附上 PayPal 交易号，立刻补发。"
+                       data-en="Nothing after 30 minutes? Check your spam folder. Still nothing - email yaif7663@agent.qq.com with your PayPal transaction ID and we resend immediately.">30분이 지나도 오지 않으면 스팸함을 확인해 주세요. 그래도 없다면 PayPal 거래 ID와 함께 yaif7663@agent.qq.com 으로 메일을 보내주세요. 즉시 재발송합니다.</p>
+                </div>
+            </div>
+
+            <!-- 授权码显示区域 -->
+            <div id="license-area" style="display:none">
+                <div class="license-received">
+                    <p data-zh="🎉 订单已确认！您的授权码：" data-en="🎉 Order confirmed! Your license key:">🎉 주문이 확인되었습니다. 라이선스 키:</p>
+                    <div class="license-key-display" id="license-key-display"></div>
+                    <p style="font-size:14px;color:var(--text-light);margin-top:12px"
+                       data-zh="请将此授权码保存好，在词盾软件中激活使用。"
+                       data-en="Please save this license key and activate it in WordShield software.">이 라이선스 키를 저장한 뒤 WordShield 소프트웨어에서 활성화해 주세요.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ★下载源铁律：GitHub 是别人家的地（本号已被误封），付费产品不能只有它。
+        //   全球源 = Cloudflare R2（出站流量 0 元）；国内源 = 腾讯云 COS（待开通）。
+        const DOWNLOAD_URL = 'https://pub-349e4e91afbd410b9fa5bef7ec1a36cc.r2.dev/WordShield_v1.14.0.zip';   // 全球（Cloudflare R2）
+        const DOWNLOAD_URL_CN = '';   // 国内（腾讯云 COS，填了才显示按钮）
+        const DL_FILE = 'WordShield_v1.14.0.zip';
+        const DL_SHA256 = '786838f7a68dbda257e0556ca1ef84132425d9e7b861010a367f69b9aba757af';
+
+        // ★ 收款配置（改价 / 换账户只改这里，改完必须重跑 tools/build_site.py）
+        //   铁律：美元价是独立锚定的海外心理价位，**绝不是人民币 ÷ 汇率**。
+        //   PayPal 用 _xclick 直达付款页，金额写死，避免用户手填出错。
+        const PAYPAL_ACCOUNT = 'tommy.liang@163.com';
+        const SUPPORT_EMAIL = 'yaif7663@agent.qq.com';
+        function paypalUrl(plan) {
+            const amounts = {pro: '69.90', lifetime: '99.90', enterprise: '299.00'};
+            const names = {
+                pro: 'WordShield Pro (1 year)',
+                lifetime: 'WordShield Lifetime (one-time)',
+                enterprise: 'WordShield Team (1-5 seats, 1 year)'
+            };
+            const amt = amounts[plan] || amounts.pro;
+            const nm = encodeURIComponent(names[plan] || names.pro);
+            return 'https://www.paypal.com/cgi-bin/webscr?cmd=_xclick' +
+                   '&business=' + PAYPAL_ACCOUNT.replace('@', '%40') +
+                   '&no_shipping=1&currency_code=USD' +
+                   '&item_name=' + nm + '&amount=' + amt;
+        }
+        const PRICE_LBL = {pro: '/year', life: ' one-time', ent: '/year from'};
+        let currentLang = 'en';
+        let currentPlan = 'pro';
+        let currentSeats = 1;
+
+        // 企业版阶梯定价
+        // ★双轨定价铁律：美元价是独立锚定的海外心理价位，**绝不是人民币 ÷ 汇率**。
+        //   企业版阶梯 1:1 数字锚定：¥299/¥499/¥799/¥1299 ↔ $299/$499/$799/$1299
+        const seatPrices = {
+            zh: [
+                { range: '1-5台', price: '¥299', usd: '$299' },
+                { range: '6-10台', price: '¥499', usd: '$499' },
+                { range: '11-20台', price: '¥799', usd: '$799' },
+                { range: '21-50台', price: '¥1,299', usd: '$1,299' },
+                { range: '50+台', price: '定制报价', usd: 'Custom quote' }
+            ],
+            en: [
+                { range: '1-5 seats', price: '$299', usd: '$299' },
+                { range: '6-10 seats', price: '$499', usd: '$499' },
+                { range: '11-20 seats', price: '$799', usd: '$799' },
+                { range: '21-50 seats', price: '$1,299', usd: '$1,299' },
+                { range: '50+ seats', price: 'Custom', usd: 'Custom' }
+            ]
+        };
+
+        function updateSeatPrice() {
+            const select = document.getElementById('seats-select');
+            const info = document.getElementById('seat-price-info');
+            currentSeats = parseInt(select.value);
+            const prices = currentLang === 'zh' ? seatPrices.zh : seatPrices.en;
+            const p = prices[currentSeats - 1];
+            info.innerHTML = `<strong>${p.range}</strong>: ${p.price}`;
+        }
+
+        function toggleLang() {
+            currentLang = currentLang === 'zh' ? 'en' : 'zh';
+            // 记住用户手动选择，下次不再被自动跳转覆盖
+            try { localStorage.setItem('ws_lang', currentLang); } catch (e) {}
+            document.querySelectorAll('[data-zh]').forEach(el => {
+                const v = el.getAttribute('data-' + currentLang);
+                // 含标签的（如 <strong>xxx@163.com</strong>）必须走 innerHTML，
+                // 否则 textContent 会把标签显示成字面量
+                if (v.includes('<')) { el.innerHTML = v; } else { el.textContent = v; }
+            });
+            updateSeatPrice();
+            // ★美元价独立锚定，绝不是人民币 ÷ 汇率：Pro $69.9 / Lifetime $99.9 / Ent $299
+            document.getElementById('pro-price').innerHTML = currentLang === 'en'
+                ? '$69.9<span>/year</span>'
+                : '¥99<span>/年</span>';
+            document.getElementById('lifetime-price').innerHTML = currentLang === 'en'
+                ? '$99.9<span> one-time</span>'
+                : '¥199<span> 一次性</span>';
+            document.getElementById('ent-price').innerHTML = currentLang === 'en'
+                ? '$299<span>/year from</span>'
+                : '¥299<span>/年起</span>';
+        }
+
+        function toggleTheme() {
+            document.body.classList.toggle('dark');
+        }
+
+        function showModal(plan) {
+            currentPlan = plan;
+            const modal = document.getElementById('modal');
+            const title = document.getElementById('modal-title');
+            const price = document.getElementById('modal-price');
+            const paymentArea = document.getElementById('payment-area');
+            const licenseArea = document.getElementById('license-area');
+
+            // 重置显示
+            paymentArea.style.display = 'none';
+            licenseArea.style.display = 'none';
+
+            const plans = {
+                'free': {
+                    zh: '免费下载',
+                    en: 'Free Download',
+                    priceZh: '',
+                    priceEn: ''
+                },
+                'pro': {
+                    zh: '升级专业版',
+                    en: 'Upgrade to Pro',
+                    priceZh: currentLang === 'zh' ? '¥99/年' : '$69.9/year',
+                    priceEn: currentLang === 'zh' ? '¥99/年' : '$69.9/year'
+                },
+                'lifetime': {
+                    zh: '终身版买断',
+                    en: 'Lifetime License',
+                    priceZh: currentLang === 'zh' ? '¥199 一次性' : '$99.9 one-time',
+                    priceEn: currentLang === 'zh' ? '¥199 一次性' : '$99.9 one-time'
+                },
+                'enterprise': {
+                    zh: '企业版购买',
+                    en: 'Enterprise License',
+                    priceZh: currentLang === 'zh' ? '¥299起/年' : '$299/year from',
+                    priceEn: currentLang === 'zh' ? '¥299起/年' : '$299/year from'
+                }
+            };
+
+            const p = plans[plan] || plans['pro'];
+            // ★ 原代码写死 p.zh —— 英文/西语页弹窗标题也显示中文，已修
+            title.textContent = (currentLang === 'zh') ? p.zh : p.en;
+            price.textContent = (currentLang === 'zh')
+                ? (p.priceZh || p.priceEn) : (p.priceEn || p.priceZh);
+
+            if (plan === 'free') {
+                licenseArea.style.display = 'block';
+                document.getElementById('license-key-display').innerHTML =
+                    '<span style="font-size:14px;font-weight:normal">' +
+                    (currentLang === 'zh'
+                        ? '免费版无需付费，下载即可使用：<br>'
+                        : 'The free tier needs no payment. Download here: ') +
+                    `<br><a href="${DOWNLOAD_URL}" target="_blank"` +
+                    ' style="color:var(--primary);font-weight:600">' +
+                    (currentLang === 'zh' ? '📥 下载 词盾 v1.14.0' : '📥 Download WordShield v1.14.0') +
+                    '</a></span>';
+            } else {
+                paymentArea.style.display = 'block';
+                // 重置支付区域
+                document.getElementById('wechat-section').style.display = 'block';
+                document.getElementById('paypal-section').style.display = 'none';
+                document.getElementById('user-email').value = '';
+                const payBtn = document.getElementById('paypal-pay-btn');
+                if (payBtn) { payBtn.href = paypalUrl(plan); }
+            }
+
+            modal.classList.add('active');
+        }
+
+        function switchPayment(method) {
+            const wechatSection = document.getElementById('wechat-section');
+            const paypalSection = document.getElementById('paypal-section');
+            const btnWechat = document.getElementById('btn-wechat');
+            const btnPaypal = document.getElementById('btn-paypal');
+
+            if (method === 'paypal') {
+                wechatSection.style.display = 'none';
+                paypalSection.style.display = 'block';
+                btnWechat.className = 'method-btn outline';
+                btnPaypal.className = 'method-btn';
+            } else {
+                wechatSection.style.display = 'block';
+                paypalSection.style.display = 'none';
+                btnWechat.className = 'method-btn';
+                btnPaypal.className = 'method-btn outline';
+            }
+        }
+
+        function confirmPaid() {
+            const email = document.getElementById('user-email').value;
+            if (!email || !email.includes('@')) {
+                alert(currentLang === 'zh' ? '请输入有效邮箱地址' : 'Please enter a valid email');
+                return;
+            }
+            // 静态版：直接显示邮件指引
+            const planNames = { free: '免费版', pro: '专业版', lifetime: '终身版', enterprise: '企业版' };
+            const seats = currentPlan === 'enterprise' ? currentSeats : 1;
+            const msg = currentLang === 'zh'
+                ? `请发送以下信息至 tommy.liang@163.com ：\n\n` +
+                  `• 邮箱：${email}\n` +
+                  `• 购买方案：${planNames[currentPlan]}\n` +
+                  `• 终端数量：${seats}台\n` +
+                  `• 付款方式：微信支付\n\n` +
+                  `我们将通过邮件发送授权码。`
+                : `Please send the following to tommy.liang@163.com :\n\n` +
+                  `• Email: ${email}\n` +
+                  `• Plan: ${planNames[currentPlan]}\n` +
+                  `• Seats: ${seats}\n` +
+                  `• Payment: WeChat Pay\n\n` +
+                  `We will send the license key via email.`;
+            document.getElementById('payment-area').style.display = 'none';
+            document.getElementById('license-area').style.display = 'block';
+            document.getElementById('license-key-display').innerHTML =
+                `<span style="font-size:14px;font-weight:normal">${msg}</span>`;
+        }
+
+        function confirmPaypal() {
+            // ★ 静态站点没有后端，原先那个「提交邮箱」控件其实是死路
+            //   （用户填了也没人收得到）。真实发码链路是：
+            //   PayPal 收款通知 → 转发到机器人邮箱 → 自动签发并回信给买家。
+            //   所以这里只做「已付款后怎么办」的自助指引，不做假提交。
+            const planNames = {free: '免费版', pro: '专业版', lifetime: '终身版', enterprise: '企业版'};
+            const enNames = {free: 'Free', pro: 'Pro', lifetime: 'Lifetime', enterprise: 'Enterprise'};
+            const support = SUPPORT_EMAIL;
+            const msg = (currentLang === 'zh')
+                ? `授权码会自动发送到你 PayPal 账户的邮箱，通常几分钟内到达。<br><br>` +
+                  `发件人：<b>${support}</b><br>` +
+                  `套餐：<b>${planNames[currentPlan] || planNames.pro}</b><br><br>` +
+                  `超过 30 分钟仍未收到？请先查垃圾邮件箱；` +
+                  `仍没有就发邮件到 <b>${support}</b>，附上 PayPal 交易号，我们会立刻补发。`
+                : `Your license key is emailed automatically to your PayPal address - usually within minutes.<br><br>` +
+                  `From: <b>${support}</b><br>` +
+                  `Plan: <b>${enNames[currentPlan] || enNames.pro}</b><br><br>` +
+                  `Nothing after 30 minutes? Check your spam folder first. ` +
+                  `Still nothing - email <b>${support}</b> with your PayPal transaction ID and we resend right away.`;
+            document.getElementById('payment-area').style.display = 'none';
+            document.getElementById('license-area').style.display = 'block';
+            document.getElementById('license-key-display').innerHTML =
+                `<span style="font-size:14px;font-weight:normal">${msg}</span>`;
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.remove('active');
+        }
+
+
+        document.querySelectorAll('.faq-q').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.parentElement.classList.toggle('open');
+            });
+        });
+
+        // Close modal on outside click
+        document.getElementById('modal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    
+        // 国内源填了才显示第二个按钮；未填时只显示全球源（避免死链）
+        (function initDownload() {
+            const cn = document.getElementById('dlCn');
+            const g = document.getElementById('dlGlobal');
+            if (g && DOWNLOAD_URL) g.href = DOWNLOAD_URL;
+            if (cn && DOWNLOAD_URL_CN && DOWNLOAD_URL_CN !== '#') {
+                cn.href = DOWNLOAD_URL_CN;
+                cn.style.display = 'inline-block';
+            }
+            // 杀软误报说明里的校验值：由 DL_SHA256 填充（发版自动同步，绝不写死）
+            const shaEl = document.getElementById('dlSha');
+            if (shaEl && typeof DL_SHA256 !== 'undefined') shaEl.textContent = DL_SHA256;
+            const cmdEl = document.getElementById('dlVerifyCmd');
+            if (cmdEl && typeof DL_FILE !== 'undefined') {
+                cmdEl.textContent = 'Get-FileHash .\\' + DL_FILE + ' -Algorithm SHA256';
+            }
+        })();
+
+        // ★ 语言自动跳转：用什么语言搜进来，就落到什么语言页面。
+        //   只在英文根页执行（其它语种页 lang 不是 en，直接 return，避免乱跳）。
+        //   AI 爬虫基本不执行 JS，它们看到的仍是英文页 —— 这对 GEO 无害，
+        //   因为语种路由主要由 hreflang 完成，这里只是给真人访客兜底。
+        (function autoLang() {
+            try {
+                if (document.documentElement.lang !== 'en') return;
+                // 1) URL 参数 ?lang=xx 优先级最高（推广链接可强制语种）
+                var forced = new URLSearchParams(location.search).get('lang');
+                if (forced) { localStorage.setItem('ws_lang', forced); return; }
+                // 2) 用户手动切过语言就尊重他的选择
+                if (localStorage.getItem('ws_lang')) return;
+                // 3) 按浏览器语言跳转
+                var nav = (navigator.language || '').toLowerCase();
+                if (!nav) return;
+                var map = { zh: 'zh', es: 'es', pt: 'pt', de: 'de', fr: 'fr', ja: 'ja', ko: 'ko' };
+                var target = map[nav.split('-')[0]];
+                if (!target) return;   // en 及其它语种 → 留在英文页
+                location.replace(target + '.html' + location.hash);
+            } catch (e) { /* 隐私模式等禁用了 storage，忽略 */ }
+        })();
+    </script>
+<script>
+        (function () {
+          try {
+            document.getElementById('pro-price').innerHTML =
+              '$69.9<span>' + PRICE_LBL.pro + '</span>';
+            document.getElementById('lifetime-price').innerHTML =
+              '$99.9<span>' + PRICE_LBL.life + '</span>';
+            document.getElementById('ent-price').innerHTML =
+              '$299<span>' + PRICE_LBL.ent + '</span>';
+          } catch (e) {}
+        })();
+        </script>
+        </body>
+</html>

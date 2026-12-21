@@ -1,0 +1,22 @@
+=== exit=0 ===
+STEP 1
+STEP 2
+STEP 3
+STEP 4
+STEP 5
+STEP 6
+sens openai_api_key
+STEP 7
+帮我写一封请假邮件，语气正式一点 未知
+STEP 8
+STEP 9
+STEP 10
+STEP 11
+STEP 12
+STEP 13
+cb 检测到疑似密码 / 密钥时不保存（推荐） True
+STEP 14
+
+--- stderr ---
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.

@@ -1,0 +1,73 @@
+--- ui/main_window.py  共 2 处 ---
+  ui/main_window.py:75  勾了也画成没勾
+  ui/main_window.py:444  换目录
+--- ui/dialogs.py  共 2 处 ---
+  ui/dialogs.py:752  清空
+  ui/dialogs.py:776  清空
+--- ui/llm_dialog.py  共 1 处 ---
+  ui/llm_dialog.py:455  llm_config.json 写入失败，请检查目录权限
+--- ui/license_dialog.py  共 2 处 ---
+  ui/license_dialog.py:164  词盾_授权申请.json
+  ui/license_dialog.py:172  把这个文件发给作者，即可换回授权码
+--- ui/share_dialog.py  共 1 处 ---
+  ui/share_dialog.py:81  中文
+--- services/plans.py  共 38 处 ---
+  services/plans.py:28  免费版
+  services/plans.py:30  永久
+  services/plans.py:31  够用就好，先跑起来
+  services/plans.py:33  AI 类应用提示词自动捕获
+  services/plans.py:34  本地永久存储（数据只在你自己电脑）
+  services/plans.py:35  关键词 / 来源 / 日期 三重检索
+  services/plans.py:36  自动去重：完全相同 · 包含升级 · 近似吸收
+  services/plans.py:37  跨设备同步（网盘目录，记录级合并）
+  services/plans.py:38  自定义数据目录（卸载也不丢记录）
+  services/plans.py:39  使用说明 + 常见问题
+  services/plans.py:41  内置 AI 解读需升级专业版
+  services/plans.py:46  专业版
+  services/plans.py:48  /年
+  services/plans.py:49  把 AI 解读和多应用捕获打开
+  services/plans.py:51  免费版全部功能
+  services/plans.py:52  AI 智能解读（5 种分析维度 × 6 种范围）
+  services/plans.py:53  内置引擎开箱即用，也可填自己的模型 Key
+  services/plans.py:54  捕获所有应用（不限 AI 白名单）
+  services/plans.py:55  去重进阶：相似度去重 / 跨来源 / 阈值可调
+  services/plans.py:56  开机自启、数据目录等全部设置项
+  services/plans.py:58  单用户授权，绑定本机
+  services/plans.py:64  企业版
+  services/plans.py:66  /年起
+  services/plans.py:67  多台设备 + 团队一起用
+  services/plans.py:69  专业版全部功能
+  services/plans.py:70  按授权终端数量阶梯定价（见下方档位）
+  services/plans.py:71  AI 解读不限次数
+  services/plans.py:72  优先技术支持
+  services/plans.py:74  团队空间 / API 接入 / 定制开发：规划中，可先联系我们沟通
+  services/plans.py:82  1-5 台
+  services/plans.py:83  6-10 台
+  services/plans.py:84  11-20 台
+  services/plans.py:85  21-50 台
+  services/plans.py:86  50+ 台
+  services/plans.py:91  点「去付款」完成支付（微信 / 支付宝）
+  services/plans.py:92  复制下面的<b>机器码</b>，发给作者（微信 / 邮件均可）
+  services/plans.py:93  作者签发授权码后发回给你
+  services/plans.py:94  把授权码粘贴进「输入授权码」框，点激活
+--- services/analysis_modes.py  共 3 处 ---
+  services/analysis_modes.py:54  [{i}] 来源={src} 时间={tm}\n{content}
+  services/analysis_modes.py:55  共 {len(prompts)} 条提示词
+  services/analysis_modes.py:56  （本次分析取前 {limit} 条）
+--- services/license.py  共 9 处 ---
+  services/license.py:46  授权码格式不正确
+  services/license.py:47  授权码签名验证失败（不是本软件签发的授权）
+  services/license.py:48  授权码与本机不匹配（换机需重新申请）
+  services/license.py:49  授权已过期
+  services/license.py:50  检测到系统时间被回拨，授权暂时失效
+  services/license.py:51  当前授权未包含此功能
+  services/license.py:369  未授权
+  services/license.py:373  ，剩余 {left} 天
+  services/license.py:376  已授权{tail}
+
+合计硬编码 UI 文案（不含注释/docstring）：58 处
+
+=== 收款链接现状 ===
+  PAY_URL_PRO = 'https://wordshield.app.workbuddy.host/#pricing'
+  PAY_URL_TEAM = 'https://wordshield.app.workbuddy.host/#pricing'
+  CONTACT_URL = 'https://wordshield.app.workbuddy.host/#pricing'

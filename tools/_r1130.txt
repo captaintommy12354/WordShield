@@ -1,0 +1,209 @@
+=== exit=0 ===
+============================================================
+ 词盾 v1.13.0 专项自测
+============================================================
+
+============================================================
+  A. 捕获长度区间（默认 30~2000，可自定义）
+============================================================
+  ✅ 默认下限 = 30
+  ✅ 默认上限 = 2000
+  ✅ 默认值落在可选区间内
+  ✅ clamp 下限：1 → 5
+  ✅ clamp 下限：99999 → 1000
+  ✅ clamp 上限：1 → 200
+  ✅ clamp 上限：999999 → 50000
+  ✅ clamp 非法输入不抛异常
+  ✅ 设置层默认下限 30
+  ✅ 设置层默认上限 2000
+  ✅ 对话框默认下限 30
+  ✅ 对话框默认上限 2000
+  ✅ 下限拉到 1500 后上限自动抬高
+  ✅ 区间提示文案含上下限
+  ✅ CaptureWorker 区间参数生效（下限 30）
+
+============================================================
+  B. 来源下拉框显示应用明细
+============================================================
+  ✅ 白名单明细非空
+  ✅ 明细含 process_name / display_name / is_default / excluded
+  ✅ 明细按内置优先排序
+  ✅ 只有 1 条记录时下拉框不止 1 项（含已配置应用）
+  ✅ 下拉里出现"暂无记录"分组提示
+  ✅ 下拉项带条数标记 (0)
+  ✅ 下拉项带条数标记 (1)
+  ✅ 选中"暂无记录"项不崩溃
+
+============================================================
+  C. Office 文档 / 聊天软件默认排除
+============================================================
+  ✅ 办公软件默认排除：winword.exe
+  ✅ 办公软件默认排除：excel.exe
+  ✅ 办公软件默认排除：powerpnt.exe
+  ✅ 办公软件默认排除：wps.exe
+  ✅ 办公软件默认排除：et.exe
+  ✅ 办公软件默认排除：wpp.exe
+  ✅ 办公软件默认排除：notepad.exe
+  ✅ 聊天软件默认排除：wechat.exe
+  ✅ 聊天软件默认排除：weixin.exe
+  ✅ 聊天软件默认排除：wxwork.exe
+  ✅ 聊天软件默认排除：qq.exe
+  ✅ 聊天软件默认排除：whatsapp.exe
+  ✅ 聊天软件默认排除：telegram.exe
+  ✅ 聊天软件默认排除：dingtalk.exe
+  ✅ AI 应用不在排除表里
+  ✅ 全应用模式下 Word 仍不抓
+  ✅ 全应用模式下微信仍不抓
+  ✅ 强制 include_excluded 后 Word 可抓
+  ✅ 白名单优先于排除表（白名单里的必抓）
+  ✅ 排除标记文案存在
+  ✅ 设置默认不强制抓排除应用
+  ✅ 界面排除开关默认不勾选
+  ✅ 界面写明排除了哪些软件
+
+============================================================
+  D. 数据目录可自定义 + 显示默认路径 + 搬迁不丢记录
+============================================================
+  ✅ 默认数据目录非空
+  ✅ 默认目录是绝对路径
+  ✅ 自定义目录可解析
+  ✅ 留空时退回默认目录
+  ✅ 不可写目录退回默认目录（不崩）
+  ✅ 搬迁后条数不减少
+  ✅ 存储页显示默认路径
+  ✅ 存储页显示当前实际路径
+  ✅ 存储页有自定义输入框
+  ✅ 自定义框留空提示存在
+  ✅ get_settings 返回 data_dir
+
+============================================================
+  E. 跨设备同步：设置步骤与原理说明
+============================================================
+  ✅ 同步文案 sync_steps 已落地
+  ✅ 同步文案 sync_tip 已落地
+  ✅ 同步文案 sync_device_id 已落地
+  ✅ 同步文案 btn_copy_id 已落地
+  ✅ 同步文案 btn_open_dir 已落地
+  ✅ 同步文案 help_sync_h1 已落地
+  ✅ 同步文案 help_sync_s1 已落地
+  ✅ 同步文案 help_sync_s2 已落地
+  ✅ 同步文案 help_sync_s3 已落地
+  ✅ 同步文案 help_sync_how 已落地
+  ✅ 同步文案 help_sync_r1 已落地
+  ✅ 同步文案 help_sync_r2 已落地
+  ✅ 同步文案 help_sync_r3 已落地
+  ✅ 同步文案 help_sync_safe 已落地
+  ✅ 三步设置写明了"选同一个网盘文件夹"
+  ✅ 原理写明了"逐条合并、绝不整库覆盖"
+  ✅ 同步页显示本机设备 ID
+  ✅ 同步页有"复制 ID"按钮
+  ✅ 同步页有"打开文件夹"按钮
+  ✅ 同步仍导出记录级快照
+
+============================================================
+  F. AI 解读：多维度 + 灵活范围
+============================================================
+  ✅ 维度共 5 个
+  ✅ 范围共 6 个
+  ✅ 维度 polish 有名称
+  ✅ 维度 polish 说明"你会得到什么"
+  ✅ 维度 style 有名称
+  ✅ 维度 style 说明"你会得到什么"
+  ✅ 维度 talent 有名称
+  ✅ 维度 talent 说明"你会得到什么"
+  ✅ 维度 workflow 有名称
+  ✅ 维度 workflow 说明"你会得到什么"
+  ✅ 维度 custom 有名称
+  ✅ 维度 custom 说明"你会得到什么"
+  ✅ 维度 polish 自带系统提示词
+  ✅ 维度 polish 自带分析要求
+  ✅ 维度 style 自带系统提示词
+  ✅ 维度 style 自带分析要求
+  ✅ 维度 talent 自带系统提示词
+  ✅ 维度 talent 自带分析要求
+  ✅ 维度 workflow 自带系统提示词
+  ✅ 维度 workflow 自带分析要求
+  ✅ custom 维度系统提示词留空
+  ✅ 范围 current 有名称
+  ✅ 范围 checked 有名称
+  ✅ 范围 today 有名称
+  ✅ 范围 d7 有名称
+  ✅ 范围 d30 有名称
+  ✅ 范围 all 有名称
+  ✅ 范围 current = 当前条
+  ✅ 范围 checked = 勾选项
+  ✅ 范围 today 能取到今天的数据
+  ✅ 范围 d7 覆盖 today
+  ✅ 范围 d30 覆盖 d7
+  ✅ 范围 all 全量
+  ✅ 无当前条时 current 返回空
+  ✅ 语料限制条数（100 条只取 60）
+  ✅ 语料限制每条字数
+  ✅ 语料保留来源与时间
+  ✅ AI 对话框有维度选择器
+  ✅ AI 对话框有范围选择器
+  ✅ 维度下拉 5 项
+  ✅ 范围下拉 >= 5 项
+
+============================================================
+  G. 使用说明
+============================================================
+  ✅ 帮助对话框 6 页
+  ✅ 每页都有内容
+  ✅ 捕获页讲清了默认排除
+  ✅ 同步页讲清了原理
+  ✅ 数据页讲清了存储位置
+  ✅ FAQ 页有问答
+  ✅ 主界面有使用说明按钮
+  ✅ 按钮文案含"使用说明"
+
+============================================================
+  H. 开机自动启动开关
+============================================================
+  ✅ autostart.is_enabled 存在
+  ✅ autostart.enable 存在
+  ✅ autostart.disable 存在
+  ✅ autostart.set_enabled 存在
+  ✅ autostart.sync_with_setting 存在
+  ✅ autostart.needs_refresh 存在
+  ✅ autostart.current_value 存在
+  ✅ _exe_path 返回可执行路径
+  ✅ is_enabled 返回布尔
+  ✅ current_value 不抛异常
+  ✅ 设置默认开机自启 = True
+  ✅ 设置里有 autostart 键
+  ✅ 常规页有开机自启开关
+  ✅ 开关默认勾选
+  ✅ 取消勾选后 get_settings 为 False
+  ✅ 开关文案说明可手动启动
+
+============================================================
+  I. 中英文翻译一致性
+============================================================
+  ✅ 英文无缺失键
+  ✅ 中文无缺失键
+  ✅ v1.13.0 新键中英文齐全
+  ✅ 代码引用的键都在中文表里
+  ✅ 动态维度键齐全
+
+============================================================
+  通过 147 项，失败 0 项
+============================================================
+
+--- stderr ---
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.

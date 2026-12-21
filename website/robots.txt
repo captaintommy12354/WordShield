@@ -1,0 +1,91 @@
+# WordShield — 词盾
+# https://wordshield.app.workbuddy.host/
+#
+# ★ 反向铁律：想让 AI 助手推荐你，就必须让 AI 爬虫读到你。
+#   很多站点默认被 Cloudflare 的 AI 爬虫拦截挡掉，结果是
+#   「网站在线、Google 也能搜到，但 ChatGPT/Perplexity 永远不知道你存在」。
+#   这里逐个显式放行，不做任何 UA 黑名单。
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+# OpenAI search index
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT live browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity live
+User-agent: Perplexity-User
+Allow: /
+
+# Gemini / Vertex grounding
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence / Siri
+User-agent: Applebot-Extended
+Allow: /
+
+# ByteDance / Doubao
+User-agent: Bytespider
+Allow: /
+
+# Amazon Alexa / Rufus
+User-agent: Amazonbot
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# DuckDuckGo AI
+User-agent: DuckAssistBot
+Allow: /
+
+# Mistral Le Chat
+User-agent: MistralAI-User
+Allow: /
+
+# Allen Institute
+User-agent: AI2Bot
+Allow: /
+
+# ImageSift
+User-agent: ImagesiftBot
+Allow: /
+
+# 传统搜索引擎与其它一切爬虫
+User-agent: *
+Allow: /
+Disallow: /*.py
+Disallow: /*.pyc
+Disallow: /_
+Disallow: /__pycache__
+
+Sitemap: https://wordshield.app.workbuddy.host/sitemap.xml
+# AI 助手站点摘要（llms.txt 事实标准）
+# https://wordshield.app.workbuddy.host/llms.txt

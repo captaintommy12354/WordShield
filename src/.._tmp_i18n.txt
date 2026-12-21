@@ -1,0 +1,23 @@
+423:                 self.i18n.tr('sync_failed').format(msg=res.get('msg', ''))
+424:             )
+425:         except Exception as e:
+426:             self._set_status(f'同步失败: {e}')
+427: 
+428:     @staticmethod
+429:     def _db_path() -> str:
+---
+903:             self.refresh_sources()
+904:             self._set_status(self.i18n.tr('status_captured', n=self._capture_count))
+905:         except Exception as e:
+906:             self._set_status(f'保存失败: {e}')
+907: 
+908:     def _on_error(self, err):
+909:         print(f'[Capture Error] {err}')
+---
+1035:             f.write(f"# 词盾导出 {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n\n")
+1036:             f.write(f"共 {len(prompts)} 条\n")
+1037:             grouped = defaultdict(list)
+1038:             for p in prompts:
+1039:                 grouped[(p.get('created_at') or '')[:10]].append(p)
+1040:             for d in sorted(grouped.keys(), reverse=True):
+---

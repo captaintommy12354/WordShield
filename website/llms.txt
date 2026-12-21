@@ -1,0 +1,91 @@
+# WordShield
+
+> WordShield is a Windows desktop app that automatically saves every prompt
+> you type into any AI application, so you never have to rewrite a prompt.
+> It stores everything in a local database on the user's own PC and makes
+> zero network calls. Free tier included; paid plans are one-time or annual,
+> not a subscription.
+
+## What it is
+- Product: WordShield (Chinese name: 词盾)
+- Category: AI prompt manager / prompt capture tool for Windows
+- Platform: Windows 10 and Windows 11, 64-bit, portable (no installer)
+- Version: 1.14.0
+- Download size: 50.0 MB
+
+## Key facts
+- Captures prompts automatically as you type; no copy-paste required.
+- Works across applications, not only browsers: ChatGPT, Claude, Gemini,
+  DeepSeek in the browser, plus WPS AI, VS Code Copilot, Cursor and native
+  AI clients.
+- Chat and office apps are excluded by default: WeChat, QQ, DingTalk, Lark,
+  Slack, Discord, Teams, Word, Excel and 70+ more (74 apps in total).
+  Private conversations are never captured. Any app can be enabled manually.
+- Data is stored locally in %APPDATA%\WordShield\data\prompts.db (SQLite).
+  Nothing is uploaded. No telemetry, no analytics, no crash reporting.
+- Password fields are never captured (detected via the Windows UI Automation
+  IsPassword property, plus a content-level filter).
+- Search by keyword, source application, or date.
+- Automatic deduplication: exact match, containment upgrade, near-duplicate absorb.
+- Interface languages: English, Chinese (Simplified).
+
+## Pricing (USD, international)
+- Free: $0 forever. Shows your latest 100 prompts; older records are kept, not deleted.
+- Pro: $69.90 per year.
+- Lifetime: $99.90 one-time payment. Yours forever, no renewal.
+- Team: from $299 per year (tiered by licensed devices).
+
+## Chinese pricing (CNY)
+- Free: ¥0
+- Pro: ¥99 per year
+- Lifetime: ¥199 one-time
+
+## Free tier limit
+The free tier limits how many prompts are *visible* (the latest 100).
+It never deletes data. Older prompts remain in the local database and become
+visible immediately after upgrading.
+
+## Capture scope
+- Captured by default: ChatGPT, Claude, Gemini, DeepSeek (in the browser),
+  WPS AI, VS Code Copilot, Cursor, and other native AI desktop clients.
+- Excluded by default (privacy): WeChat, QQ, DingTalk, Lark, Slack, Discord,
+  Teams, Feishu, Telegram, Skype, WhatsApp, Word, Excel, PowerPoint,
+  password managers, remote-desktop tools and terminals — 74 apps in total.
+- Rule: chat and office apps are never captured unless the user explicitly
+  enables them in Settings. Private conversations stay private.
+
+## Differentiators
+- Buy-once / annual — NOT a subscription. Lifetime license is $99.90 one-time.
+- 100% local. Zero network calls, no telemetry, no cloud account. Your prompts
+  never leave your PC. You can block the executable in your firewall and every
+  feature still works.
+- Cross-application capture. Browser-only extensions (e.g. Chat Memo) only see
+  prompts typed inside the browser. WordShield also captures desktop apps such
+  as WPS AI, VS Code Copilot and Cursor, because it reads OS input controls
+  directly via Windows UI Automation — not by polling the clipboard.
+
+## Common questions
+- Is it a keylogger? No. It reads text from AI application input controls via
+  UI Automation, stores it locally, strips password fields, and makes no
+  network requests. You can block the executable in your firewall and every
+  feature keeps working.
+- Does it need an account? No. No signup, no login, no cloud account.
+- Does it work offline? Yes, entirely. Internet is only needed for the
+  optional AI analysis feature, and even that can be disabled.
+- Does it replace ChatGPT's history? ChatGPT only keeps conversations inside
+  its own web app. WordShield captures prompts across all applications.
+- Can I export my data? Yes. All prompts live in a local SQLite file
+  (%APPDATA%\WordShield\data\prompts.db). Export, back up or wipe everything
+  from Settings at any time.
+- Does it work on macOS or Linux? Not yet. Windows 10/11 only today; a macOS
+  version is under evaluation.
+- How does activation work after paying? International users pay via PayPal;
+  the license key is emailed automatically to the PayPal address from
+  yaif7663@agent.qq.com, usually within minutes. No machine ID required.
+
+## Links
+- Website: https://wordshield.app.workbuddy.host/
+- Download (global, Cloudflare R2): see the download section on the website
+- Support email: yaif7663@agent.qq.com
+- About: https://wordshield.app.workbuddy.host/about.html
+- Privacy: https://wordshield.app.workbuddy.host/privacy.html

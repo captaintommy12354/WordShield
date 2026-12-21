@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - WordShield 词盾</title>
+    <meta name="description" content="词盾 WordShield 隐私政策：桌面端把你输入的提示词全部存放在本机 SQLite 数据库，零网络请求、无遥测、无统计、无广告、无需注册账号。">
+    <link rel="canonical" href="https://wordshield.app.workbuddy.host/privacy-zh.html">
+    <link rel="alternate" hreflang="zh" href="https://wordshield.app.workbuddy.host/privacy-zh.html">
+    <link rel="alternate" hreflang="en" href="https://wordshield.app.workbuddy.host/privacy.html">
+    <link rel="alternate" hreflang="x-default" href="https://wordshield.app.workbuddy.host/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://wordshield.app.workbuddy.host/es.html">
+    <link rel="alternate" hreflang="pt" href="https://wordshield.app.workbuddy.host/pt.html">
+    <link rel="alternate" hreflang="de" href="https://wordshield.app.workbuddy.host/de.html">
+    <link rel="alternate" hreflang="fr" href="https://wordshield.app.workbuddy.host/fr.html">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "WordShield 隐私政策",
+      "url": "https://wordshield.app.workbuddy.host/privacy-zh.html",
+      "inLanguage": "zh",
+      "isPartOf": {"@type": "WebSite", "name": "WordShield 词盾",
+                   "url": "https://wordshield.app.workbuddy.host/"},
+      "mainEntity": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "词盾会把我的提示词上传到服务器吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。桌面端把你捕获的每条提示词都存在本机的 SQLite 数据库 %APPDATA%/WordShield/data/prompts.db 里，零网络请求。用防火墙把这个 exe 挡掉，所有功能照常工作。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "词盾会捕获我的密码吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。密码框通过 Windows UI Automation 的 IsPassword 属性识别并排除，另有内容级过滤兜底，密码不会进入本地数据库。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "词盾有广告或统计吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "没有。软件和网站都没有第三方广告、统计脚本和追踪 Cookie。免费版限制的是「可见」条数，不是靠广告变现。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "用WordShield 需要注册账号吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不需要。无需注册、无需登录、没有云账号，软件完全离线运行。"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.8;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        .header { text-align: center; margin-bottom: 40px; }
+        .header h1 { font-size: 32px; margin-bottom: 10px; }
+        .header p { color: #64748b; }
+        .back-link {
+            display: inline-block; margin-bottom: 30px;
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .content {
+            background: white; padding: 40px;
+            border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .content h2 { font-size: 20px; margin: 30px 0 15px; color: #1e293b; }
+        .content p { margin-bottom: 15px; color: #475569; }
+        .content ul { margin: 15px 0 15px 20px; color: #475569; }
+        .content li { margin-bottom: 8px; }
+        .summary {
+            background: #f0fdf4; border: 1px solid #86efac;
+            padding: 20px; border-radius: 8px; margin-bottom: 30px;
+        }
+        .summary h2 { margin-top: 0; font-size: 18px; }
+        .footer {
+            text-align: center; margin-top: 40px;
+            color: #94a3b8; font-size: 14px;
+        }
+        .footer a { color: #2563eb; text-decoration: none; }
+        .lang { text-align: center; margin-bottom: 20px; font-size: 14px; }
+        .lang a { color: #2563eb; text-decoration: none; margin: 0 6px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang">
+            <a href="/privacy.html">English</a> | <a href="/privacy-zh.html">中文</a>
+        </div>
+        <a href="https://wordshield.app.workbuddy.host/zh.html" class="back-link">← 返回首页</a>
+
+        <div class="header">
+            <h1>隐私政策</h1>
+            <p>最后更新日期：2026年9月26日</p>
+        </div>
+
+        <div class="content">
+            <div class="summary">
+                <h2>一句话版</h2>
+                <p>词盾是一款保存你在 AI 工具里输入的提示词的 Windows 桌面软件。
+                <strong>所有数据都在你自己的电脑上。</strong>软件零网络请求、没有账号体系、
+                没有遥测、没有广告、没有追踪 Cookie。用防火墙把它挡掉，所有功能照常工作。</p>
+            </div>
+
+            <h2>1. 桌面端存了什么</h2>
+            <p>捕获到的提示词写入本机的 SQLite 数据库：</p>
+            <ul>
+                <li><strong>位置：</strong> <code>%APPDATA%\WordShield\data\prompts.db</code>
+                    （可在「设置 → 存储」里改到别处）</li>
+                <li><strong>内容：</strong>提示词正文、来源应用、时间戳</li>
+                <li><strong>去向：</strong>哪也不去，永不离开你的电脑</li>
+            </ul>
+
+            <h2>2. 桌面端绝不收集什么</h2>
+            <ul>
+                <li><strong>密码：</strong>通过 Windows UI Automation 的 <code>IsPassword</code>
+                    属性识别并排除密码框，另有内容级过滤兜底</li>
+                <li><strong>剪贴板：</strong>从不读写系统剪贴板，不影响你正常的复制粘贴</li>
+                <li><strong>遥测：</strong>没有统计、没有崩溃上报、没有用量回传</li>
+                <li><strong>输入框之外的按键：</strong>读取的是当前输入控件的文本，
+                    不是记录全局原始按键</li>
+            </ul>
+            <p>只有可选的「AI 解读」功能会联网，调用的是你自己配置的
+            OpenAI 兼容接口。关掉它，软件就完全离线。</p>
+
+            <h2>3. 本网站收集什么</h2>
+            <p>本站不部署任何统计脚本、广告脚本和追踪 Cookie，没有 Google Analytics、
+            没有 AdSense、没有第三方广告联盟。托管平台可能保留标准的 Web 访问日志
+            （IP、User-Agent、时间）用于运维，我们不会用它做用户画像。</p>
+
+            <h2>4. 如果你购买了授权</h2>
+            <ul>
+                <li><strong>支付：</strong>海外走 PayPal，国内走微信支付。
+                    我们拿不到也不会存储你的银行卡或支付密码。</li>
+                <li><strong>我们收到的：</strong>付款时填写的邮箱地址，用于发送授权码。</li>
+                <li><strong>授权码：</strong>RSA-2048 离线签名、本地校验，激活时不联网。</li>
+            </ul>
+
+            <h2>5. Cookie</h2>
+            <p>本站不设置广告 Cookie 和追踪 Cookie。浏览器里只保存一个界面语言偏好，
+            存在本地，用来避免每次重新猜语言。</p>
+
+            <h2>6. 你的权利</h2>
+            <ul>
+                <li>查看全部数据：就是你磁盘上那一个 SQLite 文件</li>
+                <li>删除：在设置里清空数据库，或直接删掉这个文件</li>
+                <li>要求删除订单记录：发邮件给我们，即可删除</li>
+                <li>索取我们持有的与你购买相关的全部信息</li>
+            </ul>
+
+            <h2>7. 联系我们</h2>
+            <p>隐私或数据相关问题，请发邮件至：<br>
+            <strong>yaif7663@agent.qq.com</strong></p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 WordShield 词盾 |
+               <a href="/about-zh.html">关于我们</a> |
+               <a href="/zh.html">返回首页</a></p>
+        </div>
+    </div>
+</body>
+</html>

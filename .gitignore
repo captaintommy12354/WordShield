@@ -1,0 +1,48 @@
+# ===== 密钥与凭证：绝不入库 =====
+tools/_r2_credentials.json
+tools/promote/_creds.json
+tools/_private_key.pem
+tools/*token*.txt
+*token*.txt
+!release/GITHUB_MANUAL.md
+
+# ===== 大文件：exe/zip 只能走 Release 附件，绝不进仓库 =====
+*.exe
+*.zip
+dist/
+build/
+# v1.14.0：实际打包产物目录带版本后缀（dist_v1139 / build_v1140），
+# 原来的 dist/ build/ 模式匹配不到，导致 4.8 万文件险些入库。
+src/dist_v*/
+src/build_v*/
+dist_v*/
+build_v*/
+*.spec
+
+# ===== 调试/取证产物（不进源码仓库） =====
+.playwright-mcp/
+.pytest_cache/
+_archive_旧版本/
+release/*.zip
+release/WordShield_v*/
+# 解压后的发行目录（exe + _internal 运行时）整体不入库，安装包只走 Release 附件
+release/词盾_*/
+release/*_internal/
+
+# ===== 用户数据 / 调试库 =====
+*.db
+src/prompts.db
+*.log
+*.txt.tmp
+src/_*.txt
+src/**/_*.txt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== 本机临时产物 =====
+release/_*.txt
+release/_*.js

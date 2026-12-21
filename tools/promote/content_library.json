@@ -1,0 +1,93 @@
+{
+  "site": "https://wordshield.app.workbuddy.host/",
+  "download": "https://pub-349e4e91afbd410b9fa5bef7ec1a36cc.r2.dev/WordShield_v1.14.0.zip",
+  "support_email": "yaif7663@agent.qq.com",
+  "rules": {
+    "reddit_max_posts_per_day": 1,
+    "reddit_must_declare_founder": true,
+    "every_post_unique_body": true,
+    "no_ai_generated_generic_pitches": true,
+    "always_carve_out_chat_apps": true
+  },
+  "posts": [
+    {
+      "id": "reddit_sideproject_1",
+      "channel": "reddit",
+      "target": "r/SideProject",
+      "status": "ready",
+      "title": "I kept losing the prompts I spent 20 minutes writing, so I built a Windows tool that auto-saves them locally",
+      "body": "Like a lot of you, I live in ChatGPT / Claude / VS Code Copilot all day. The problem: I'd craft a great prompt, close the tab, and it was gone. None of the browser-only tools caught the prompts I typed into desktop apps like WPS AI or Cursor.\n\nSo I built WordShield. It reads the text you type into AI app input controls via Windows UI Automation and saves it to a local SQLite file. No clipboard polling, no cloud, no account.\n\nA few design choices I'm proud of:\n- 100% local. Zero network calls. You can block the .exe in your firewall and every feature still works.\n- Chat and office apps (WeChat, QQ, Teams, Word, Excel and 70+ more) are excluded by default, so private conversations are never captured.\n- Free tier keeps your latest 10 prompts; paid is a one-time $99.9 (lifetime) or $69.9/yr — not a subscription.\n\nIt's Windows 10/11 only for now. Happy to answer anything — I'm the dev."
+    },
+    {
+      "id": "reddit_privacy_1",
+      "channel": "reddit",
+      "target": "r/privacy",
+      "status": "ready",
+      "title": "A prompt-capture tool that makes zero network calls — your prompts never leave your PC",
+      "body": "Most 'AI productivity' tools sync your data to their cloud. I wanted the opposite: something that captures the prompts I type across apps but stores everything on my own machine.\n\nWordShield does exactly that. It hooks Windows UI Automation to read what you type into AI inputs (ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot, Cursor…), writes it to a local SQLite DB, and stops there. No telemetry, no analytics, no crash reporting, no account.\n\nPrivacy specifics that matter here:\n- Chat/office apps (WeChat, QQ, Teams, Slack, Word, Excel… 74 in total) are excluded by default.\n- Password fields are detected and never stored.\n- You can export or wipe the whole DB from Settings.\n\nI'm the developer. AMA, especially if you want to know how the capture works without polling the clipboard."
+    },
+    {
+      "id": "reddit_selfhosted_1",
+      "channel": "reddit",
+      "target": "r/selfhosted",
+      "status": "ready",
+      "title": "Local-first prompt manager for Windows — no server, your data stays in a SQLite file you own",
+      "body": "For the self-hosted-minded: WordShield is a local-first Windows app that auto-captures your AI prompts and stores them in %APPDATA%\\WordShield\\data\\prompts.db (plain SQLite). There is no server, no sync-to-cloud, no account.\n\nIt captures across apps — browser AIs plus desktop ones like WPS AI, VS Code Copilot and Cursor — because it reads the OS input controls directly, not just the browser. Chat and office apps are excluded by default for privacy.\n\nYou own the file. Back it up, open it with any SQLite tool, export or delete whenever you want. Free tier = latest 10 prompts; paid is one-time $99.9 lifetime. Windows 10/11. I built it — happy to go deep on the architecture."
+    },
+    {
+      "id": "reddit_localllama_1",
+      "channel": "reddit",
+      "target": "r/LocalLLaMA",
+      "status": "ready",
+      "title": "Tool to never lose a prompt you typed into Claude/ChatGPT/Cursor — fully local, no cloud",
+      "body": "If you burn time crafting prompts for local and cloud models alike, you've probably lost a few to a closed tab. WordShield auto-saves every prompt you type into AI inputs — ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot, Cursor — into a local SQLite DB.\n\nWhy it fits the local-LLM mindset:\n- Zero network calls. The .exe can be firewalled and nothing breaks.\n- No telemetry, no account.\n- Chat/office apps excluded by default (privacy by design).\n\nIt's Windows-only today. Free 10-prompt tier, one-time $99.9 lifetime upgrade. I'm the dev — curious what this community would want for local-model workflows."
+    },
+    {
+      "id": "reddit_prompteng_1",
+      "channel": "reddit",
+      "target": "r/PromptEngineering",
+      "status": "ready",
+      "title": "Stop rewriting prompts from scratch — a Windows tool that remembers every prompt you've ever typed",
+      "body": "Prompt engineering is iterative. You write a good one, tweak it, lose the original. I built WordShield so that never happens: it captures every prompt you type into any AI app — browser or desktop — and lets you search by keyword, source app, or date.\n\nDetails that matter for this crowd:\n- Cross-app: ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot, Cursor.\n- Local SQLite, no cloud, no account, no telemetry.\n- Deduplication so near-duplicates don't pile up.\n- Chat/office apps excluded by default (privacy).\n\nFree tier keeps your latest 10; lifetime is a one-time $99.9. Windows 10/11. I'm the developer — would love feedback from heavy prompt engineers."
+    },
+    {
+      "id": "reddit_windows11_1",
+      "channel": "reddit",
+      "target": "r/Windows11",
+      "status": "ready",
+      "title": "A small Windows utility that quietly saves every AI prompt you type (local SQLite, no cloud)",
+      "body": "Sharing a utility I made for myself and ended up shipping: WordShield. If you use ChatGPT/Claude/Copilot/Cursor on Windows, it auto-saves the prompts you type into a local SQLite file so you can find them later.\n\n- Works across apps, not just the browser (WPS AI, VS Code Copilot, Cursor included).\n- 100% local, zero network calls, no account.\n- Chat and office apps excluded by default.\n- Free for 10 prompts; one-time $99.9 lifetime.\n\nPortable — unzip and run, about 50 MB. Windows 10/11. I'm the dev, AMA."
+    },
+    {
+      "id": "reddit_productivity_1",
+      "channel": "reddit",
+      "target": "r/productivity",
+      "status": "ready",
+      "title": "I stopped losing my best AI prompts with a tiny local Windows app",
+      "body": "Productivity win of the week: WordShield. It sits in the background and saves every prompt I type into any AI app to a local file, so 'what was that great prompt I wrote Tuesday?' is a search away.\n\n- Captures ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot, Cursor.\n- Fully local, no cloud, no account, no telemetry.\n- Privacy-first: chat/office apps excluded by default.\n- Free 10-prompt tier; $99.9 one-time lifetime.\n\nWindows 10/11. I built it — happy to share how it works."
+    }
+  ],
+  "manual": [
+    {
+      "id": "hn_showhn_1",
+      "channel": "hackernews",
+      "status": "ready",
+      "title": "Show HN: WordShield – auto-capture every prompt you type into AI apps, local-only",
+      "body": "WordShield is a Windows app that auto-saves every prompt you type into AI applications — ChatGPT, Claude, Gemini, DeepSeek in the browser, plus desktop apps like WPS AI, VS Code Copilot and Cursor.\n\nHow it works: it reads text from AI app input controls via Windows UI Automation (not by polling the clipboard), writes each prompt to a local SQLite file, and makes zero network calls. Password fields are detected and skipped. Chat and office apps are excluded by default, so private conversations are never captured.\n\nWhy local-only: your prompts are yours. No telemetry, no account, no cloud. You can firewall the executable and every feature still works. Free tier keeps your latest 10 prompts; paid is a one-time $99.9 lifetime or $69.9/yr — not a subscription.\n\nTech notes for the curious: Chinese text retrieval uses UI Automation Value patterns (not key-event replay, which breaks under Electron); Chinese search uses LIKE substring matching because FTS5's unicode61 tokenizer doesn't split CJK. Windows 10/11 only today.\n\nI'm the developer. AMA."
+    },
+    {
+      "id": "ph_launch_1",
+      "channel": "producthunt",
+      "status": "ready",
+      "title": "WordShield – Never rewrite a prompt again: auto-capture every AI prompt, 100% local",
+      "body": "WordShield automatically saves every prompt you type into any AI app on Windows — ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot, Cursor. Everything stays in a local SQLite file; nothing is uploaded.\n\n🛡️ Local-first: zero network calls, no telemetry, no account.\n🔒 Privacy by default: chat & office apps excluded.\n💸 Buy once: $99.9 lifetime, not a subscription.\n🆓 Free tier: your latest 10 prompts, forever.\n\nPerfect for people who live in AI tools and keep losing their best prompts to a closed tab."
+    },
+    {
+      "id": "alternativeto_1",
+      "channel": "alternativeto",
+      "status": "ready",
+      "title": "WordShield",
+      "body": "WordShield auto-captures every prompt you type into ChatGPT, Claude, Gemini, DeepSeek, WPS AI, VS Code Copilot and Cursor — across the browser AND desktop apps. Chat and office apps (WeChat, QQ, Teams, Word, Excel and 70+ more) are excluded by default, so private conversations are never captured. Free tier: 10 prompts. Paid: one-time $99.9 (lifetime) or $69.9/yr, no subscription. All data stays in a local SQLite file on your PC; nothing is uploaded. Windows 10/11. (Freemium.)"
+    }
+  ]
+}

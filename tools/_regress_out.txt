@@ -1,0 +1,17 @@
+OK  test_v126.py       通过  27  失败   0  exit=0
+OK  test_v127.py       通过  35  失败   0  exit=0
+OK  test_v129.py       通过  72  失败   0  exit=0
+OK  test_v1130.py      通过 147  失败   0  exit=0
+OK  test_ui.py         通过  34  失败   0  exit=0
+OK  test_llm.py        通过  28  失败   0  exit=0
+OK  test_v1131.py      通过  63  失败   0  exit=0
+OK  test_v1132.py      通过  98  失败   0  exit=0
+OK  test_v1135_license.py 通过  64  失败   0  exit=0
+OK  test_v1135_capture.py 通过 175  失败   0  exit=0
+OK  test_v1135_sync.py 通过  58  失败   0  exit=0
+OK  test_v1135_ui.py   通过  53  失败   0  exit=0
+OK  test_v1136_quota.py 通过  91  失败   0  exit=0
+OK  test_site.py       通过 319  失败   0  exit=0
+
+合计：通过 1264 项，失败 0 项
+真实数据库未被改动（438272/1790458152）—— 测试隔离正常

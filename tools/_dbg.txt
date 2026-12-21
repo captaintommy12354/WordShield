@@ -1,0 +1,14 @@
+===== test_v126.py =====
+===== test_v129.py =====
+7: C. 抓取丢失修复（切窗口结算 / 发送后清空即结算 / 超长截断不丢弃）
+190: ok('控件内容被清空=已发送 -> 立即结算',
+319: ok('主界面不再有"清空全部"按钮挂载',
+321: ok('底部按钮里没有清空', 'self.clear_btn.clicked.connect' not in src)
+322: ok('清空入口移入设置', 'wants_clear_all' in src)
+325: ok('清空需勾选确认', 'clear_confirm_cb' in dlg)
+326: ok('清空需手输"清空"二字', "'清空'" in dlg)
+===== test_v1131.py =====
+72: ok('企业版有终端数量阶梯', len(plans.TEAM_TIERS) >= 4, len(plans.TEAM_TIERS))
+73: ok('阶梯含 1-5 台 ¥299/年', plans.TEAM_TIERS[0]['devices'] == '1-5 台'
+74: and plans.TEAM_TIERS[0]['price'] == '¥299/年')
+75: ok('购买流程 4 步', len(plans.BUY_STEPS) == 4, len(plans.BUY_STEPS))

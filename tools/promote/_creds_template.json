@@ -1,0 +1,7 @@
+{
+  "client_id": "REPLACE_WITH_REDDIT_APP_CLIENT_ID",
+  "client_secret": "REPLACE_WITH_REDDIT_APP_SECRET",
+  "username": "REPLACE_WITH_REDDIT_USERNAME",
+  "password": "REPLACE_WITH_REDDIT_PASSWORD",
+  "user_agent": "wordshield-promoter/1.0 by u/REPLACE_WITH_REDDIT_USERNAME"
+}

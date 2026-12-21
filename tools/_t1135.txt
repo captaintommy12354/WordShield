@@ -1,0 +1,66 @@
+
+=== 1. P0-3 默认数据目录必须落在 APPDATA ===
+✅ default_data_dir 在 APPDATA 下  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data]
+✅ default_data_dir 含 WordShield\data  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data]
+✅ 默认目录不是安装目录（_internal/src）  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data vs D:\华为云盘\20260904 提示词智能管理器研发中\src]
+✅ default_data_dir 目录已真实建出来  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data]
+✅ resolve_data_dir("") 走默认  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data]
+✅ 自定义目录仍然优先
+✅ APPDATA 缺失时降级到用户目录（不退回安装目录）  [C:\Users\famou\WordShield\data]
+
+=== 2. P0-3 旧库一次性自动迁移（旧库不删） ===
+✅ 迁移已发生  [{'moved': True, 'from': 'C:\\Users\\famou\\AppData\\Local\\Temp\\ws_v1135_77fxhixf\\install\\_internal\\prompts.db', 'to': 'C:\\Users\\famou\\AppData\\Local\\Temp\\ws_v1135_77fxhixf\\AppData\\Roaming\\WordShield\\data\\prompts.db', 'count': 3}]
+✅ 迁移条数一致（3 条）  [3]
+✅ 新库真的落在 APPDATA  [C:\Users\famou\AppData\Local\Temp\ws_v1135_77fxhixf\AppData\Roaming\WordShield\data\prompts.db]
+✅ 新库能打开且是同一个库  [3]
+✅ 旧库没有被删（保守，绝不丢数据）
+✅ 旧库里的内容还在  [3]
+✅ 新库已存在时不再重复迁移  [{'moved': False}]
+✅ 用户自定义过目录时不自动迁移  [{'moved': False}]
+✅ 用户自定义目录时新库没被凭空建出来
+✅ 旧库 0 条时不迁移  [{'moved': False}]
+✅ zh/en 都有 data_migrated 键
+✅ data_migrated 带 {path}/{n} 占位
+✅ 英文 data_migrated 无中文  [Your data was moved to: {path} ({n} records). The old database was kept in place, not deleted.]
+
+=== 3. P0-4 造 5000 条：load_data() 性能 ===
+✅ 5000 条测试数据已写入  [5000]
+✅ load_data() < 1.5s（实测 0.38s）  [0.38s]
+✅ load_data() 期间 itemChanged 未被逐条触发  [0 次]
+✅ 5000 条全部渲染出来  [5000 条]
+✅ 日期分组头存在  [21 个]
+✅ 分组头带日期与条数
+✅ 分组头条数之和 = 5000
+
+=== 4. P0-4 捕获一条不再全量重建 ===
+✅ 捕获没有触发 load_data() 全量重建  [0 次]
+✅ 单次捕获耗时 < 0.5s（实测 0.059s）  [0.059s]
+✅ 捕获后列表只多了 1 行  [5021 -> 5022]
+✅ 顶部仍是今天的分组头
+✅ 新记录插在分组头下面第一条
+✅ 改写已有记录时不新增重复行  [5022 -> 5022]
+✅ 被改写的记录仍然只有一行  [1]
+
+=== 5. 勾选计数增量维护（不再全表扫描） ===
+✅ 重建后计数归零
+✅ 勾 3 条后计数 = 3  [3]
+✅ 增量计数与全表扫描结果一致  [3]
+✅ 取消 1 条后计数 = 2  [2]
+✅ 取消后仍与全表扫描一致  [2]
+✅ 状态栏"已选 N 条"跟随计数  [已选 2 条]
+✅ 全选后计数 = 全部条目数  [5000 vs 5000]
+✅ 全选后与全表扫描一致  [5000]
+✅ 取消全选后计数 = 0
+✅ 取消全选后与全表扫描一致
+
+=== 6. P0-1 托盘退出必须真的结束事件循环 ===
+✅ 事件循环已退出（未等到 1.5s 兜底超时）  [timed out after 0.20s]
+✅ 退出耗时 < 1.0s（实测 0.20s）  [0.20s]
+✅ 退出后捕获线程已停
+✅ 退出后 SQLite 连接已关
+✅ _on_exit 会走到 QApplication.quit()
+✅ closeEvent 的强制退出分支也会触发 quit  [{'v': True}]
+✅ 强制退出分支 accept 了关闭事件
+
+==============================================
+通过 51 项，失败 0 项

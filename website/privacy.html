@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WordShield</title>
+    <meta name="description" content="WordShield privacy policy: the desktop app stores every captured prompt in a local SQLite database on your own PC and makes zero network requests. No telemetry, no analytics, no ads, no account required.">
+    <link rel="canonical" href="https://wordshield.app.workbuddy.host/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://wordshield.app.workbuddy.host/privacy.html">
+    <link rel="alternate" hreflang="zh" href="https://wordshield.app.workbuddy.host/privacy-zh.html">
+    <link rel="alternate" hreflang="x-default" href="https://wordshield.app.workbuddy.host/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://wordshield.app.workbuddy.host/es.html">
+    <link rel="alternate" hreflang="pt" href="https://wordshield.app.workbuddy.host/pt.html">
+    <link rel="alternate" hreflang="de" href="https://wordshield.app.workbuddy.host/de.html">
+    <link rel="alternate" hreflang="fr" href="https://wordshield.app.workbuddy.host/fr.html">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "WordShield Privacy Policy",
+      "url": "https://wordshield.app.workbuddy.host/privacy.html",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "name": "WordShield",
+                   "url": "https://wordshield.app.workbuddy.host/"},
+      "mainEntity": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does WordShield upload my prompts to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The desktop app stores every captured prompt in a local SQLite database at %APPDATA%/WordShield/data/prompts.db on your own PC. It makes zero network requests. There is no server to talk to: block the executable in your firewall and every feature keeps working."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WordShield capture my passwords?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Password fields are excluded using the Windows UI Automation IsPassword property, backed by a content-level filter. Password text never reaches the local database."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WordShield show ads or run analytics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There are no third-party ads, no analytics scripts, and no tracking cookies anywhere in the app or on this website. The free tier is limited by how many prompts are visible, not by advertising."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to use WordShield?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no signup, no login and no cloud account. The app runs entirely offline."
+            }
+          }
+        ]
+      }
+    }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.8;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        .header { text-align: center; margin-bottom: 40px; }
+        .header h1 { font-size: 32px; margin-bottom: 10px; }
+        .header p { color: #64748b; }
+        .back-link {
+            display: inline-block; margin-bottom: 30px;
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .content {
+            background: white; padding: 40px;
+            border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .content h2 { font-size: 20px; margin: 30px 0 15px; color: #1e293b; }
+        .content p { margin-bottom: 15px; color: #475569; }
+        .content ul { margin: 15px 0 15px 20px; color: #475569; }
+        .content li { margin-bottom: 8px; }
+        .summary {
+            background: #f0fdf4; border: 1px solid #86efac;
+            padding: 20px; border-radius: 8px; margin-bottom: 30px;
+        }
+        .summary h2 { margin-top: 0; font-size: 18px; }
+        .footer {
+            text-align: center; margin-top: 40px;
+            color: #94a3b8; font-size: 14px;
+        }
+        .footer a { color: #2563eb; text-decoration: none; }
+        .lang { text-align: center; margin-bottom: 20px; font-size: 14px; }
+        .lang a { color: #2563eb; text-decoration: none; margin: 0 6px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang">
+            <a href="/privacy.html">English</a> | <a href="/privacy-zh.html">中文</a>
+        </div>
+        <a href="https://wordshield.app.workbuddy.host/" class="back-link">&larr; Back to WordShield</a>
+
+        <div class="header">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: 26 September 2026</p>
+        </div>
+
+        <div class="content">
+            <div class="summary">
+                <h2>The short version</h2>
+                <p>WordShield is a Windows desktop app that saves the prompts you type
+                into AI tools. <strong>Everything stays on your own PC.</strong> The app makes
+                zero network requests, has no account system, runs no telemetry, shows no ads
+                and sets no tracking cookies. You can block the executable in your firewall
+                and every feature keeps working.</p>
+            </div>
+
+            <h2>1. What the desktop app stores</h2>
+            <p>Captured prompts are written to a local SQLite database on your own computer:</p>
+            <ul>
+                <li><strong>Location:</strong> <code>%APPDATA%\WordShield\data\prompts.db</code>
+                    (you can move this folder from Settings &rarr; Storage)</li>
+                <li><strong>Contents:</strong> the prompt text, the source application,
+                    and a timestamp</li>
+                <li><strong>Where it goes:</strong> nowhere. It never leaves your machine.</li>
+            </ul>
+
+            <h2>2. What the desktop app never collects</h2>
+            <ul>
+                <li><strong>Passwords:</strong> password fields are excluded via the Windows
+                    UI Automation <code>IsPassword</code> property, plus a content-level filter</li>
+                <li><strong>Clipboard:</strong> WordShield never reads or writes the system
+                    clipboard, so your normal copy and paste is untouched</li>
+                <li><strong>Telemetry:</strong> no analytics, no crash reporting, no usage stats</li>
+                <li><strong>Keystrokes outside AI inputs:</strong> text is read from the focused
+                    input control, not recorded as a raw global key log</li>
+            </ul>
+            <p>Network access is only used by the optional AI analysis feature, which calls an
+            OpenAI-compatible endpoint you configure yourself. Turn it off and the app is
+            fully offline.</p>
+
+            <h2>3. What this website collects</h2>
+            <p>This website runs no analytics scripts, no advertising scripts and no tracking
+            cookies. There is no Google Analytics, no AdSense, and no third-party ad network.
+            Our hosting provider may keep standard web-server access logs (IP address,
+            user agent, time) for operational reasons; we do not use them to build profiles.</p>
+
+            <h2>4. If you buy a license</h2>
+            <ul>
+                <li><strong>Payment:</strong> handled by PayPal (international) or WeChat Pay
+                    (China). We never receive or store your card or bank details.</li>
+                <li><strong>What we receive:</strong> the email address attached to your payment,
+                    so we can send your license key.</li>
+                <li><strong>License keys:</strong> signed offline with RSA-2048 and validated
+                    locally. Activation does not phone home.</li>
+            </ul>
+
+            <h2>5. Cookies</h2>
+            <p>This website sets no advertising or tracking cookies. The only value stored in
+            your browser is your interface language preference, kept locally so the app and
+            site do not have to guess.</p>
+
+            <h2>6. Your rights</h2>
+            <ul>
+                <li>See everything stored about you: it is one SQLite file on your own disk</li>
+                <li>Delete it: clear the database from Settings, or delete the file</li>
+                <li>Ask us to delete any order record: email us and it is removed</li>
+                <li>Request a copy of anything we hold about your purchase</li>
+            </ul>
+
+            <h2>7. Contact</h2>
+            <p>Questions about privacy or your data:<br>
+            <strong>yaif7663@agent.qq.com</strong></p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 WordShield |
+               <a href="/about.html">About</a> |
+               <a href="/">Home</a></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+=== exit=0 ===
+============================================================
+ 词盾 v1.13.1 专项自测
+============================================================
+
+============================================================
+  A. 应用内购买升级
+============================================================
+  ✅ 共 4 档套餐
+  ✅ 含 free / pro / lifetime / team
+  ✅ 专业版 ¥99/年
+  ✅ 企业版 ¥299/年起
+  ✅ 企业版有终端数量阶梯
+  ✅ 阶梯含 1-5 台 ¥299/年
+  ✅ 购买流程 4 步
+  ✅ 付款链接已配置
+  ✅ 终身版 ¥199 一次性
+  ✅ 专业版权益含 AI 解读
+  ✅ 企业版标明团队空间规划中
+  ✅ 升级对话框可构建 (is_vip=False)
+  ✅   显示机器码 (is_vip=False)
+  ✅   有授权码输入框 (is_vip=False)
+  ✅ 升级对话框可构建 (is_vip=True)
+  ✅   显示机器码 (is_vip=True)
+  ✅   有授权码输入框 (is_vip=True)
+  ✅ VIP 状态显示"永久有效"
+  ✅ 免费版状态提示需升级
+  ✅ 主界面有升级按钮
+  ✅ 升级按钮文案含"升级"
+  ✅ 主界面有分享按钮
+
+============================================================
+  B. 分享给伙伴（纯口碑）
+============================================================
+  ✅ 默认给出中文推荐文案
+  ✅ 文案含网址
+  ✅ 可切换英文文案
+  ✅ 可切回中文
+  ✅ 不含返利追踪逻辑
+
+============================================================
+  C. 去重「近似吸收」修复
+============================================================
+  ✅ 改过错别字的半段：不是严格子串
+  ✅ 判定为吸收（upgrade_absorb）
+  ✅ 前缀扩展判定为吸收或升级
+  ✅ 完全不同内容 → 新增
+  ✅ 相隔3小时的同前缀提问 → 保留新条
+  ✅ 紧接着的续写 → 吸收
+  ✅ 重打片段 → 跳过
+  ✅ absorb_cover：完全相同 = 1.0
+  ✅ prefix_cover：公共前缀比例正确
+  ✅ 阈值合理（0.8）
+  ✅ 写入链路：库内只剩 1 条
+  ✅ 保留的是完整版内容
+  ✅ 免费用户也有 absorb
+  ✅ 免费用户也有 containment
+  ✅ similar 仍是 VIP 专属
+  ✅ VIP 规则含 absorb
+
+============================================================
+  D. 存量整理
+============================================================
+  ✅ 造出 7 条数据
+  ✅ 整理返回扫描条数
+  ✅ 合并掉 3 条重复
+  ✅ 整理后剩 4 条
+  ✅ 保留的都是完整版
+  ✅ 无关内容未被误删
+  ✅ 二次整理幂等（不再合并）
+  ✅ 30 分钟窗口下相隔5小时不合并
+  ✅ 不限时间则合并
+  ✅ 去重页有「立即整理」按钮
+  ✅ 整理按钮文案正确
+  ✅ 有时间窗口开关
+  ✅ 时间窗口默认勾选
+  ✅ 去重页有近似吸收开关
+  ✅ 近似吸收默认开
+  ✅ 近似吸收对免费用户可用（未置灰）
+  ✅ get_settings 返回 absorb
+
+============================================================
+  E. 中英文翻译一致性
+============================================================
+  ✅ 英文无缺失键
+  ✅ 中文无缺失键
+  ✅ v1.13.1 新键齐全
+
+============================================================
+  通过 63 项，失败 0 项
+============================================================
+
+--- stderr ---
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Users/famou/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/PyQt6/Qt6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.

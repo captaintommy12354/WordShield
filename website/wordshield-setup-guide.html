@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordShield Setup Guide: First 5 Minutes | WordShield Blog</title>
+    <meta name="description" content="Complete WordShield setup guide. Learn how to install, configure, and start capturing AI prompts in under 5 minutes. Windows-only, no account needed.">
+    <meta name="keywords" content="WordShield setup, prompt manager guide, AI tool setup, Windows prompt capture, WordShield tutorial">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://wordshield.app.workbuddy.host/wordshield-setup-guide.html">
+    <meta property="og:title" content="WordShield Setup Guide: First 5 Minutes">
+    <meta property="og:description" content="Get WordShield running in 5 minutes. Complete installation and configuration guide.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://wordshield.app.workbuddy.host/wordshield-setup-guide.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WordShield Setup Guide: First 5 Minutes">
+    <meta name="twitter:description" content="Get WordShield running in 5 minutes. Complete installation and configuration guide.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1e293b; background: #f8fafc; }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        header { background: #0f172a; color: white; padding: 20px 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .logo span { color: #38bdf8; }
+        .nav-links a { color: #94a3b8; text-decoration: none; margin-left: 24px; transition: color 0.3s; }
+        .nav-links a:hover { color: white; }
+        .back-link { color: #38bdf8; text-decoration: none; font-size: 0.9rem; }
+        .back-link:hover { text-decoration: underline; }
+        main { padding: 40px 0 60px; }
+        article { background: white; border-radius: 12px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .article-header { margin-bottom: 32px; }
+        .article-meta { display: flex; gap: 16px; margin-bottom: 16px; font-size: 0.85rem; color: #64748b; }
+        .tag { background: #dcfce7; color: #16a34a; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; }
+        h1 { font-size: 2.2rem; margin-bottom: 20px; line-height: 1.3; color: #0f172a; }
+        h2 { font-size: 1.5rem; margin: 32px 0 16px; color: #0f172a; border-left: 4px solid #22c55e; padding-left: 12px; }
+        h3 { font-size: 1.2rem; margin: 24px 0 12px; color: #1e293b; }
+        p { margin-bottom: 16px; color: #374151; }
+        ul, ol { margin: 16px 0 24px 24px; }
+        li { margin-bottom: 8px; }
+        blockquote { border-left: 4px solid #22c55e; padding: 16px 20px; margin: 24px 0; background: #f0fdf4; border-radius: 0 8px 8px 0; }
+        code { background: #f1f5f9; padding: 2px 8px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #1e293b; color: #e2e8f0; padding: 20px; border-radius: 8px; overflow-x: auto; margin: 20px 0; }
+        pre code { background: transparent; padding: 0; }
+        .step { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin: 16px 0; }
+        .step-number { display: inline-block; background: #22c55e; color: white; width: 28px; height: 28px; border-radius: 50%; text-align: center; line-height: 28px; font-weight: bold; margin-right: 12px; }
+        .cta-box { background: linear-gradient(135deg, #0f172a 0%, #16a34a 100%); color: white; padding: 24px 32px; border-radius: 12px; margin: 32px 0; text-align: center; }
+        .cta-box h3 { margin-bottom: 12px; color: white; }
+        .cta-box p { color: #cbd5e1; margin-bottom: 20px; }
+        .cta-btn { display: inline-block; background: #22c55e; color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: transform 0.2s, box-shadow 0.2s; }
+        .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(34,197,94,0.4); }
+        .tip-box { background: #fefce8; border-left: 4px solid #facc15; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+        .tip-box strong { color: #a16207; }
+        .warning-box { background: #fef2f2; border-left: 4px solid #ef4444; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+        .warning-box strong { color: #dc2626; }
+        footer { background: #0f172a; color: #94a3b8; padding: 40px 0; margin-top: 60px; }
+        .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        .footer-links a { color: #94a3b8; text-decoration: none; margin-left: 24px; }
+        .footer-links a:hover { color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Word<span>Shield</span></div>
+                <div class="nav-links">
+                    <a href="/">Home</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/about">About</a>
+                    <a href="/pricing">Pricing</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <a href="/blog" class="back-link">← Back to Blog</a>
+            <article>
+                <div class="article-header">
+                    <div class="article-meta">
+                        <span class="tag">Tutorial</span>
+                        <span>October 6, 2026</span>
+                        <span>8 min read</span>
+                    </div>
+                    <h1>WordShield Setup Guide: First 5 Minutes</h1>
+                    <p>Get WordShield installed and capturing your first AI prompts in under 5 minutes. No account required. No cloud storage. Just download, install, and go.</p>
+                </div>
+
+                <p>Welcome to WordShield! This guide walks you through everything you need to get started. Whether you're a seasoned prompt engineer or just discovering AI assistants, these steps will have you capturing your first conversation in minutes.</p>
+
+                <div class="cta-box">
+                    <h3>Download WordShield v1.14.0</h3>
+                    <p>Windows 10/11 | Free tier available | No account needed</p>
+                    <a href="/" class="cta-btn">Download Now →</a>
+                </div>
+
+                <h2>System Requirements</h2>
+                <ul>
+                    <li><strong>OS:</strong> Windows 10 (1809+) or Windows 11</li>
+                    <li><strong>RAM:</strong> 4GB minimum, 8GB recommended</li>
+                    <li><strong>Disk:</strong> 200MB free space</li>
+                    <li><strong>Python:</strong> Not required (bundled)</li>
+                    <li><strong>Admin:</strong> Standard user account is sufficient</li>
+                </ul>
+
+                <h2>Step 1: Download the Installer</h2>
+
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <strong>Visit the download page</strong> — Go to <a href="/">wordshield.app.workbuddy.host</a> and click the download button.
+                    <br><br>
+                    <strong>Choose your version:</strong>
+                    <ul>
+                        <li><strong>Standard (recommended):</strong> Portable installer, no admin rights needed</li>
+                        <li><strong>Portable:</strong> Run from USB drive, zero installation</li>
+                    </ul>
+                </div>
+
+                <h2>Step 2: Install WordShield</h2>
+
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <strong>Run the installer</strong> — Double-click the downloaded <code>WordShield_v1.14.0_Setup.exe</code>
+                    <br><br>
+                    <strong>During installation:</strong>
+                    <ul>
+                        <li>Choose your install location (default is fine for most users)</li>
+                        <li>Check "Create desktop shortcut" for quick access</li>
+                        <li>Check "Start on login" if you want auto-capture from boot</li>
+                    </ul>
+                    <div class="tip-box">
+                        <strong>💡 Note:</strong> WordShield installs to <code>%APPDATA%\WordShield</code> on Windows. This keeps your data in a standard location that syncs well with cloud backups.
+                    </div>
+                </div>
+
+                <h2>Step 3: First Launch & Configuration</h2>
+
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <strong>Launch WordShield</strong> — Click the desktop icon or find it in your Start menu.
+                    <br><br>
+                    <strong>On first launch, you'll see:</strong>
+                    <ol>
+                        <li><strong>Capture settings</strong> — Default: auto-capture all text selected in AI chat windows</li>
+                        <li><strong>Storage location</strong> — Default: <code>%APPDATA%\WordShield\data</code></li>
+                        <li><strong>Hotkey configuration</strong> — Default: <code>Ctrl+Shift+W</code> to toggle capture</li>
+                    </ol>
+                </div>
+
+                <h2>Step 4: Configure Capture Settings</h2>
+
+                <p>WordShield's default settings work out of the box, but here's how to customize for your workflow:</p>
+
+                <h3>Capture Mode</h3>
+                <ul>
+                    <li><strong>Auto-capture:</strong> Every text selection in supported apps is saved automatically</li>
+                    <li><strong>Manual capture:</strong> Press <code>Ctrl+Shift+W</code> to capture selected text</li>
+                    <li><strong>Clip-only:</strong> Only capture when you use Ctrl+C (copy)</li>
+                </ul>
+
+                <h3>Supported Applications</h3>
+                <p>WordShield automatically monitors these apps by default:</p>
+                <table>
+                    <tr><th>Application</th><th>Capture Method</th></tr>
+                    <tr><td>ChatGPT / DeepSeek / Claude</td><td>UI Automation (direct text extraction)</td></tr>
+                    <tr><td>Microsoft Word</td><td>Office API + Clipboard</td></tr>
+                    <tr><td>Excel / PowerPoint</td><td>Office API</td></tr>
+                    <tr><td>Browser (Chrome/Edge)</td><td>Clipboard + UI Automation</td></tr>
+                    <tr><td>VS Code / IDEs</td><td>Clipboard + Extension API</td></tr>
+                </table>
+
+                <div class="warning-box">
+                    <strong>⚠️ Important:</strong> WordShield uses <strong>UI Automation (UIA)</strong> to read text directly from application controls — never the system clipboard. This means your copy-paste workflow is never interrupted, and sensitive clipboard data stays private.
+                </div>
+
+                <h2>Step 5: Your First Capture</h2>
+
+                <div class="step">
+                    <span class="step-number">5</span>
+                    <strong>Open any AI chat</strong> — DeepSeek, ChatGPT, Claude, or any supported application.
+                    <br><br>
+                    <strong>Try this:</strong>
+                    <ol>
+                        <li>Select any text in the chat (your prompt or the AI's response)</li>
+                        <li>Watch the WordShield tray icon pulse (confirmation flash)</li>
+                        <li>Open WordShield main window — your captured text appears instantly</li>
+                    </ol>
+                </div>
+
+                <h2>Step 6: Organize Your First Prompts</h2>
+
+                <p>Once you've captured your first prompts, organize them:</p>
+
+                <h3>Create Folders</h3>
+                <pre><code>Recommended folder structure:
+├── Work
+│   ├── Emails
+│   ├── Reports
+│   └── Research
+├── Personal
+│   ├── Writing
+│   └── Learning
+└── Templates
+    ├── Email Follow-ups
+    └── Code Review</code></pre>
+
+                <h3>Add Tags</h3>
+                <p>Tags help you find prompts faster than folders alone:</p>
+                <ul>
+                    <li><code>#deepseek</code> — From DeepSeek conversations</li>
+                    <li><code>#email</code> — Email-related prompts</li>
+                    <li><code>#code</code> — Programming prompts</li>
+                    <li><code>#write</code> — Creative writing prompts</li>
+                    <li><code>#workflow</code> — Process optimization prompts</li>
+                </ul>
+
+                <h2>Step 7: Enable Advanced Features</h2>
+
+                <h3>Auto-Sync (Optional)</h3>
+                <p>Want your prompts across multiple machines? Enable sync:</p>
+                <ol>
+                    <li>Open Settings → Sync tab</li>
+                    <li>Choose your sync method (local network folder, cloud storage, etc.)</li>
+                    <li>Set sync interval (recommended: every 5 minutes)</li>
+                </ol>
+
+                <h3>AI-Powered Analysis</h3>
+                <p>WordShield can analyze your prompts using AI:</p>
+                <ul>
+                    <li><strong>Summarize:</strong> Get a one-line summary of long prompts</li>
+                    <li><strong>Extract key points:</strong> AI identifies the main intent</li>
+                    <li><strong>Suggest improvements:</strong> AI rewrites weak prompts into stronger ones</li>
+                </ul>
+
+                <div class="tip-box">
+                    <strong>💡 Pro Workflow:</strong> Set up a daily review routine. Every Friday, open WordShield and review your week's captures. Archive the good ones, delete the noise. Your library stays clean and useful.
+                </div>
+
+                <h2>Troubleshooting</h2>
+
+                <h3>Capture Not Working?</h3>
+                <ol>
+                    <li>Check that WordShield is running (tray icon should be visible)</li>
+                    <li>Verify the app is in the monitored list (Settings → Applications)</li>
+                    <li>Try manual capture with <code>Ctrl+Shift+W</code></li>
+                    <li>Restart WordShield if the tray icon disappeared</li>
+                </ol>
+
+                <h3>Can't Find My Data?</h3>
+                <p>Data is stored at: <code>%APPDATA%\WordShield\data\prompts.db</code></p>
+                <ul>
+                    <li>Open File Explorer and paste this path</li>
+                    <li>The database file is SQLite format</li>
+                    <li>Back up this file regularly (it's your prompt library)</li>
+                </ul>
+
+                <h3>Hotkey Conflicts</h3>
+                <p>If <code>Ctrl+Shift+W</code> conflicts with another app:</p>
+                <ol>
+                    <li>Open Settings → Hotkeys</li>
+                    <li>Choose a different combination</li>
+                    <li>Test in the app you're monitoring</li>
+                </ol>
+
+                <h2>Next Steps</h2>
+
+                <p>Now that WordShield is running, here's how to get the most from it:</p>
+
+                <ol>
+                    <li><strong>Capture for 3 days</strong> — Let it accumulate naturally, see what you value</li>
+                    <li><strong>Create your first folder</strong> — Start with "Work" or "Personal"</li>
+                    <li><strong>Tag your best prompts</strong> — Searchability is the superpower</li>
+                    <li><strong>Read the full documentation</strong> — More advanced features await</li>
+                    <li><strong>Share with teammates</strong> — Team plans support shared libraries</li>
+                </ol>
+
+                <h2>Need Help?</h2>
+                <ul>
+                    <li>📧 Email: tommy.liang@163.com</li>
+                    <li>💬 In-app: Settings → Help → Contact Support</li>
+                    <li>📖 Full docs: Available in-app under Help menu</li>
+                </ul>
+
+                <div class="cta-box">
+                    <h3>Start Capturing Your Prompts Today</h3>
+                    <p>WordShield is free for individual use. No account, no subscription, no limits on captures.</p>
+                    <a href="/" class="cta-btn">Download WordShield Free →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 WordShield · Smart Prompt Manager</p>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/about">About</a>
+                    <a href="/privacy">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

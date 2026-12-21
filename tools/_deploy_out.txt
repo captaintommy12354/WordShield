@@ -1,0 +1,16 @@
+[0] 产物目录: D:\华为云盘\20260904 提示词智能管理器研发中\src\dist_v1135\词盾_v1.13.5
+[1] 终止进程 33352 词盾_v1.13.4.exe
+[2] 已备份数据库 250 条 -> D:\WordShield_backup\prompts_backup_1790345566.db
+[3] 旧版本已归档 -> D:\WordShield_backup\WordShield_old_1790345567
+[4] 新版本已部署 -> D:\WordShield
+[5] 数据库已还原 250 条 -> D:\WordShield\_internal\prompts.db
+[6] 旧快捷方式已归档: 词盾_v1.13.4.lnk
+[6] 桌面快捷方式已创建 -> D:\华为云盘\Desktop\词盾_v1.13.5.lnk
+[7] 开机自启已更新 -> D:\WordShield\词盾_v1.13.5.exe
+
+[8] 部署核对:
+  exe: True  7,059,667 bytes
+  _internal 项数: 45
+  translations: True
+  用户数据: 250 条
+  完成
