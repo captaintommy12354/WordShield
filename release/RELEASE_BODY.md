@@ -17,7 +17,7 @@ Unzip anywhere and run `词盾_v1.13.6.exe`. No installer. No account. No admin 
 Direct link / 直链：
 
 ```
-https://github.com/famoustommy/wordshield/releases/download/v1.13.6/WordShield_v1.13.6.zip
+https://github.com/captaintommy12354/WordShield/releases/download/v1.13.6/WordShield_v1.13.6.zip
 ```
 
 **Verify before you run / 下载后请核对：**
@@ -67,7 +67,7 @@ The UI always tells you the real total: *"你共有 261 条，更早的 161 条�
 
 ### "Windows protected your PC"? / 弹出蓝色警告？
 
-The binary is not code-signed (an OV certificate costs ¥2000–4000 / year). SmartScreen will show a blue dialog. Click **More info → Run anyway**. It only appears once per machine. Full explanation in [SMARTSCREEN.md](https://github.com/famoustommy/wordshield/blob/main/SMARTSCREEN.md).
+The binary is not code-signed (an OV certificate costs ¥2000–4000 / year). SmartScreen will show a blue dialog. Click **More info → Run anyway**. It only appears once per machine. Full explanation in [SMARTSCREEN.md](https://github.com/captaintommy12354/WordShield/blob/main/SMARTSCREEN.md).
 
 程序暂未做代码签名（OV 证书约 ¥2000–4000/年），首次运行点 **更多信息 → 仍要运行** 即可。
 

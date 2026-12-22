@@ -1,5 +1,7 @@
 # 词盾 GitHub 发布 —— 手动操作指引（不需要给我任何 token）
 
+> 当前仓库：`https://github.com/captaintommy12354/WordShield`；最新版本 **v1.14.0**，下载直链请到仓库 Release 页获取。下文 v1.13.6 相关示例为历史记录，仅作流程参考。
+
 全程在网页上点，约 5 分钟。所有需要输入的文字下面都能直接复制。
 
 ---
@@ -19,7 +21,7 @@
 
 点 **Create repository**。
 
-建好后会停在空仓库页面，地址是 `https://github.com/famoustommy/wordshield`。
+建好后会停在空仓库页面，地址是 `https://github.com/captaintommy12354/WordShield`。
 
 ---
 
@@ -49,7 +51,7 @@ Add WordShield v1.13.6 docs
 
 ## 第 3 步：发 Release（真正的下载页）
 
-打开 **https://github.com/famoustommy/wordshield/releases/new**
+打开 **https://github.com/captaintommy12354/WordShield/releases/new**
 
 | 字段 | 填什么 |
 |---|---|
@@ -136,13 +138,13 @@ D:\华为云盘\20260904 提示词智能管理器研发中\release\WordShield_v1
 发布成功后，页面地址就是：
 
 ```
-https://github.com/famoustommy/wordshield/releases/tag/v1.13.6
+https://github.com/captaintommy12354/WordShield/releases/tag/v1.13.6
 ```
 
 **下载直链**（放到宣传页按钮上用这个，永久有效）：
 
 ```
-https://github.com/famoustommy/wordshield/https://github.com/famoustommy/wordshield/releases/download/v1.13.6/WordShield_v1.13.6.zip
+https://github.com/captaintommy12354/WordShield/releases/download/v1.13.6/WordShield_v1.13.6.zip
 ```
 
 > 直链里有中文文件名，贴到网页里浏览器会自动转义，一般没问题。
@@ -152,6 +154,6 @@ https://github.com/famoustommy/wordshield/https://github.com/famoustommy/wordshi
 
 ## 搞定后记得做的事
 
-1. 把仓库地址 `https://github.com/famoustommy/wordshield` 放到宣传页顶部（"源码/说明"或页脚都行，GitHub 本身就是个可信度背书）
+1. 把仓库地址 `https://github.com/captaintommy12354/WordShield` 放到宣传页顶部（"源码/说明"或页脚都行，GitHub 本身就是个可信度背书）
 2. 宣传页下载按钮优先指腾讯云 COS（国内快），GitHub 作为**备用下载**放一行小字
 3. 如果你之前为这事建过 fine-grained token，去 https://github.com/settings/tokens 把它 **Delete** 掉，别留着

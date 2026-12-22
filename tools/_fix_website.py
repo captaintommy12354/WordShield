@@ -15,7 +15,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = os.path.join(ROOT, 'website', 'index.html')
 
-DL = ('https://github.com/famoustommy/wordshield/releases/download/v1.13.6/'
+DL = ('https://github.com/captaintommy12354/WordShield/releases/download/v1.13.6/'
       '%E8%AF%8D%E7%9B%BE_v1.13.6.zip')
 
 REPL = []
@@ -221,7 +221,7 @@ REPL.append((
     '                </small>\n'
     '                <br>\n'
     '                <small>\n'
-    '                    <a href="https://github.com/famoustommy/wordshield" target="_blank"\n'
+    '                    <a href="https://github.com/captaintommy12354/WordShield" target="_blank"\n'
     '                       style="color:inherit;text-decoration:underline"\n'
     '                       data-zh="GitHub 项目页 / 备用下载"\n'
     '                       data-en="GitHub project page / mirror download">GitHub 项目页 / 备用下载</a>\n'

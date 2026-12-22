@@ -64,8 +64,8 @@ def req(method, path, data=None, raw=None, ctype=None, host=API, timeout=180):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--owner', default='famoustommy')
-    ap.add_argument('--repo', default='wordshield')
+    ap.add_argument('--owner', default='captaintommy12354')
+    ap.add_argument('--repo', default='WordShield')
     # ★附件名必须用英文：GitHub asset 上传接口会把中文名吃掉
     #   （实测「词盾_v1.13.6.zip」传上去变成「_v1.13.6.zip」）
     ap.add_argument('--asset-name', default=None,
